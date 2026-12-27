@@ -556,8 +556,8 @@ func _run_all() -> void:
 	main.enter_title_screen()
 	var r0_jeep := rm.current_room.get_node_or_null("OffroadJeep") as Node3D
 	_assert(
-		hud.is_title_active and not hud._hud_stack.visible and not hud._touch_root.visible and not player.visible and r0_jeep != null and r0_jeep.position.x < -16.0 and hud._title_main_lbl.text == "DANGER DANIEL" and hud._title_sub_lbl.text == "SECRETS OF XOCHITLAN" and hud._title_hero != null and hud._title_hero.texture != null and hud._title_hero.visible,
-		"Title screen displays 'DANGER DANIEL: SECRETS OF XOCHITLAN' with hero Daniel standee, hides HUD/touch/player, and parks Jeep off-screen"
+		hud.is_title_active and not hud._hud_stack.visible and not hud._touch_root.visible and not player.visible and r0_jeep != null and r0_jeep.position.x < -16.0 and hud._title_main_lbl.text == "DANGER DANIEL" and hud._title_sub_lbl.text == "SECRETS OF XOCHITLAN" and hud._title_hero != null and hud._title_hero.texture != null and hud._title_hero.visible and hud._title_credit_lbl != null and hud._title_credit_lbl.visible and hud._title_credit_lbl.text.contains("jabro.games"),
+		"Title screen displays 'DANGER DANIEL: SECRETS OF XOCHITLAN' with hero Daniel standee, creator credit, hides HUD/touch/player, and parks Jeep off-screen"
 	)
 	main.start_game_from_title(InputPrompts.Mode.GAMEPAD)
 	await create_timer(2.2).timeout

@@ -32,6 +32,7 @@ var _title_sub_lbl: Label
 var _title_btn_plaque: NinePatchRect
 var _title_btn: Button
 var _title_hint_lbl: Label
+var _title_credit_lbl: Label
 var _title_time: float = 0.0
 var _title_tween: Tween
 
@@ -547,6 +548,24 @@ func _build_title_overlay() -> void:
 	)
 	_title_btn_plaque.add_child(_title_btn)
 
+	_title_credit_lbl = Label.new()
+	_title_credit_lbl.name = "TitleCreditLabel"
+	_title_credit_lbl.text = "A Jens Andreas Broecher Game  •  jabro.games"
+	_title_credit_lbl.anchor_left = 0.5
+	_title_credit_lbl.anchor_right = 0.5
+	_title_credit_lbl.anchor_top = 0.5
+	_title_credit_lbl.anchor_bottom = 0.5
+	_title_credit_lbl.offset_left = -61.0
+	_title_credit_lbl.offset_right = 399.0
+	_title_credit_lbl.offset_top = 152.0
+	_title_credit_lbl.offset_bottom = 178.0
+	_title_credit_lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	_title_credit_lbl.add_theme_font_size_override("font_size", 13)
+	_title_credit_lbl.add_theme_color_override("font_color", Color(0.98, 0.93, 0.80, 0.92))
+	_title_credit_lbl.add_theme_color_override("font_outline_color", Color(0.18, 0.11, 0.06, 0.90))
+	_title_credit_lbl.add_theme_constant_override("outline_size", 3)
+	_title_root.add_child(_title_credit_lbl)
+
 	# Subtle bottom controls strip showing all supported input methods!
 	_title_hint_lbl = Label.new()
 	_title_hint_lbl.name = "TitleControlsHint"
@@ -729,6 +748,8 @@ func show_title_screen() -> void:
 	_title_btn_plaque.scale = Vector2.ONE
 	_title_btn_plaque.modulate = Color.WHITE
 	_title_hint_lbl.modulate = Color.WHITE
+	if _title_credit_lbl != null:
+		_title_credit_lbl.modulate = Color.WHITE
 	if _hud_stack != null:
 		_hud_stack.visible = false
 		_hud_stack.modulate = Color(1.0, 1.0, 1.0, 0.0)
@@ -756,6 +777,8 @@ func dismiss_title_screen() -> void:
 	_title_tween.tween_property(_title_btn_plaque, "offset_bottom", 190.0, 0.30).set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_IN)
 	_title_tween.tween_property(_title_btn_plaque, "modulate:a", 0.0, 0.24)
 	_title_tween.tween_property(_title_hint_lbl, "modulate:a", 0.0, 0.22)
+	if _title_credit_lbl != null:
+		_title_tween.tween_property(_title_credit_lbl, "modulate:a", 0.0, 0.22)
 	if _hud_stack != null:
 		_hud_stack.visible = true
 		_hud_stack.position.y = -26.0

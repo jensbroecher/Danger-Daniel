@@ -1,0 +1,33 @@
+# Godot 4+ specific ignores
+.godot/
+.nomedia
+
+# Godot-specific ignores
+.import/
+export.cfg
+export_presets.cfg
+
+# Imported translations (automatically generated from CSV files)
+*.translation
+
+# Mono-specific ignores
+.mono/
+data_*/
+mono_crash.*.json
+
+# Android build artifacts (keep android/build excluded if generated)
+android/
+
+# Local audio/music render build artifacts (game-ready exports live in assets/audio/)
+audio_build/
+music_build/
+
+# Temporary / backup files
+*.tmp
+*.bak
+
+# IDE / OS clutter
+.vscode/
+Thumbs.db
+Desktop.ini
+.DS_Store

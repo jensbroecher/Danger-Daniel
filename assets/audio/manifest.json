@@ -1,0 +1,5432 @@
+{
+ "schema": "sound-effects-export/1",
+ "made_by": "sound-effects 0.5.0",
+ "target": "godot",
+ "render": "render_7",
+ "title": "Paperfold Chronicles",
+ "rate": 48000,
+ "formats": [
+  "wav",
+  "ogg"
+ ],
+ "level": {
+  "mode": "match",
+  "ceiling_dbtp": -1.0,
+  "target_lufs": -21.690164382615936,
+  "limited_by": "paper_fold_02",
+  "held": true,
+  "next": {
+   "sound": "paper_fold",
+   "rise_db": 1.64,
+   "then": "bow_shoot_02"
+  }
+ },
+ "files": 222,
+ "sounds": [
+  {
+   "id": "step",
+   "category": "foley",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -8.0,
+   "notes": "Soft footstep on hollow corrugated cardboard deck.",
+   "files": [
+    {
+     "path": "sfx/step_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/427684"
+     ],
+     "loop": null,
+     "frames": 18247,
+     "frames_added": 0,
+     "true_peak_dbtp": -10.294272203085612,
+     "loudness_lufs": -29.690095574353155,
+     "loudness_measure": "brief",
+     "bytes": 36538
+    },
+    {
+     "path": "sfx/step_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/427684"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 18119,
+     "frames_added": -128,
+     "true_peak_dbtp": -10.223636795157066,
+     "loudness_lufs": -29.65689123017459,
+     "loudness_measure": "brief",
+     "bytes": 6497
+    },
+    {
+     "path": "sfx/step_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/427684"
+     ],
+     "loop": null,
+     "frames": 19279,
+     "frames_added": 0,
+     "true_peak_dbtp": -9.483699032857903,
+     "loudness_lufs": -29.690187277327514,
+     "loudness_measure": "brief",
+     "bytes": 38602
+    },
+    {
+     "path": "sfx/step_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/427684"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 19151,
+     "frames_added": -128,
+     "true_peak_dbtp": -9.81454225687007,
+     "loudness_lufs": -29.712659863744413,
+     "loudness_measure": "brief",
+     "bytes": 6395
+    },
+    {
+     "path": "sfx/step_03.wav",
+     "variant": 3,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/427684"
+     ],
+     "loop": null,
+     "frames": 20474,
+     "frames_added": 0,
+     "true_peak_dbtp": -10.812124808672161,
+     "loudness_lufs": -29.690215119867087,
+     "loudness_measure": "brief",
+     "bytes": 40992
+    },
+    {
+     "path": "sfx/step_03.ogg",
+     "variant": 3,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/427684"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 20346,
+     "frames_added": -128,
+     "true_peak_dbtp": -10.767152524047445,
+     "loudness_lufs": -29.697848762988816,
+     "loudness_measure": "brief",
+     "bytes": 6378
+    },
+    {
+     "path": "sfx/step_04.wav",
+     "variant": 4,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/427684"
+     ],
+     "loop": null,
+     "frames": 19224,
+     "frames_added": 0,
+     "true_peak_dbtp": -12.486542215527358,
+     "loudness_lufs": -29.690178103594153,
+     "loudness_measure": "brief",
+     "bytes": 38492
+    },
+    {
+     "path": "sfx/step_04.ogg",
+     "variant": 4,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/427684"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 19096,
+     "frames_added": -128,
+     "true_peak_dbtp": -12.364118909501986,
+     "loudness_lufs": -29.706441944559266,
+     "loudness_measure": "brief",
+     "bytes": 6442
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/step.tres"
+   }
+  },
+  {
+   "id": "jump",
+   "category": "foley",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -4.0,
+   "notes": "Light upward hop off cardboard with soft paper puff.",
+   "files": [
+    {
+     "path": "sfx/jump_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "loop": null,
+     "frames": 15571,
+     "frames_added": 0,
+     "true_peak_dbtp": -8.643429690429803,
+     "loudness_lufs": -25.690149302113387,
+     "loudness_measure": "brief",
+     "bytes": 31186
+    },
+    {
+     "path": "sfx/jump_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 15443,
+     "frames_added": -128,
+     "true_peak_dbtp": -8.61199244302095,
+     "loudness_lufs": -25.707915398762854,
+     "loudness_measure": "brief",
+     "bytes": 6379
+    },
+    {
+     "path": "sfx/jump_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "loop": null,
+     "frames": 15529,
+     "frames_added": 0,
+     "true_peak_dbtp": -8.508284439658675,
+     "loudness_lufs": -25.69015911740548,
+     "loudness_measure": "brief",
+     "bytes": 31102
+    },
+    {
+     "path": "sfx/jump_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 15401,
+     "frames_added": -128,
+     "true_peak_dbtp": -8.464439877070756,
+     "loudness_lufs": -25.652979136401825,
+     "loudness_measure": "brief",
+     "bytes": 6334
+    },
+    {
+     "path": "sfx/jump_03.wav",
+     "variant": 3,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "loop": null,
+     "frames": 15477,
+     "frames_added": 0,
+     "true_peak_dbtp": -8.662944034243278,
+     "loudness_lufs": -25.6901354123156,
+     "loudness_measure": "brief",
+     "bytes": 30998
+    },
+    {
+     "path": "sfx/jump_03.ogg",
+     "variant": 3,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 15349,
+     "frames_added": -128,
+     "true_peak_dbtp": -8.670553351082525,
+     "loudness_lufs": -25.652674136492887,
+     "loudness_measure": "brief",
+     "bytes": 6338
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/jump.tres"
+   }
+  },
+  {
+   "id": "slash",
+   "category": "foley",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -1.0,
+   "notes": "Crisp machete cleave combining recorded blade swoosh with thin metallic air ring.",
+   "files": [
+    {
+     "path": "sfx/slash_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/263595"
+     ],
+     "loop": null,
+     "frames": 17172,
+     "frames_added": 0,
+     "true_peak_dbtp": -8.256065466775063,
+     "loudness_lufs": -22.690166339226657,
+     "loudness_measure": "brief",
+     "bytes": 34388
+    },
+    {
+     "path": "sfx/slash_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/263595"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 17044,
+     "frames_added": -128,
+     "true_peak_dbtp": -8.125122091793251,
+     "loudness_lufs": -22.725585440452292,
+     "loudness_measure": "brief",
+     "bytes": 7298
+    },
+    {
+     "path": "sfx/slash_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/268227"
+     ],
+     "loop": null,
+     "frames": 19298,
+     "frames_added": 0,
+     "true_peak_dbtp": -10.909822930909707,
+     "loudness_lufs": -22.690119949495756,
+     "loudness_measure": "brief",
+     "bytes": 38640
+    },
+    {
+     "path": "sfx/slash_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/268227"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 19170,
+     "frames_added": -128,
+     "true_peak_dbtp": -11.641537488972753,
+     "loudness_lufs": -23.021191696776643,
+     "loudness_measure": "brief",
+     "bytes": 8379
+    },
+    {
+     "path": "sfx/slash_03.wav",
+     "variant": 3,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/268226"
+     ],
+     "loop": null,
+     "frames": 24492,
+     "frames_added": 0,
+     "true_peak_dbtp": -6.364958556602131,
+     "loudness_lufs": -22.690168880514523,
+     "loudness_measure": "brief",
+     "bytes": 49028
+    },
+    {
+     "path": "sfx/slash_03.ogg",
+     "variant": 3,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/268226"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 24364,
+     "frames_added": -128,
+     "true_peak_dbtp": -6.795895865155371,
+     "loudness_lufs": -22.991803466012964,
+     "loudness_measure": "brief",
+     "bytes": 8797
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/slash.tres"
+   }
+  },
+  {
+   "id": "slash_hit",
+   "category": "impact",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": 0.0,
+   "notes": "Punchy machete strike on cardboard enemy or prop.",
+   "files": [
+    {
+     "path": "sfx/slash_hit_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/369710"
+     ],
+     "loop": null,
+     "frames": 12842,
+     "frames_added": 0,
+     "true_peak_dbtp": -4.384303623267286,
+     "loudness_lufs": -21.69014512476844,
+     "loudness_measure": "brief",
+     "bytes": 25728
+    },
+    {
+     "path": "sfx/slash_hit_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/369710"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 12714,
+     "frames_added": -128,
+     "true_peak_dbtp": -4.546260953631251,
+     "loudness_lufs": -21.688764410592288,
+     "loudness_measure": "brief",
+     "bytes": 5968
+    },
+    {
+     "path": "sfx/slash_hit_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/103999"
+     ],
+     "loop": null,
+     "frames": 14080,
+     "frames_added": 0,
+     "true_peak_dbtp": -4.414487303485094,
+     "loudness_lufs": -21.69014668427676,
+     "loudness_measure": "brief",
+     "bytes": 28204
+    },
+    {
+     "path": "sfx/slash_hit_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/103999"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 13952,
+     "frames_added": -128,
+     "true_peak_dbtp": -4.921346868781562,
+     "loudness_lufs": -21.80669949461333,
+     "loudness_measure": "brief",
+     "bytes": 5942
+    },
+    {
+     "path": "sfx/slash_hit_03.wav",
+     "variant": 3,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/369710"
+     ],
+     "loop": null,
+     "frames": 12876,
+     "frames_added": 0,
+     "true_peak_dbtp": -4.858832814097008,
+     "loudness_lufs": -21.69014933211633,
+     "loudness_measure": "brief",
+     "bytes": 25796
+    },
+    {
+     "path": "sfx/slash_hit_03.ogg",
+     "variant": 3,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/369710"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 12748,
+     "frames_added": -128,
+     "true_peak_dbtp": -4.9244978722791135,
+     "loudness_lufs": -21.71877258715886,
+     "loudness_measure": "brief",
+     "bytes": 6030
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/slash_hit.tres"
+   }
+  },
+  {
+   "id": "vine_cut",
+   "category": "foley",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -1.0,
+   "notes": "Tearing cardboard jungle vines apart cleanly.",
+   "files": [
+    {
+     "path": "sfx/vine_cut_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/90801"
+     ],
+     "loop": null,
+     "frames": 16633,
+     "frames_added": 0,
+     "true_peak_dbtp": -7.645679759707427,
+     "loudness_lufs": -22.690151971714652,
+     "loudness_measure": "brief",
+     "bytes": 33310
+    },
+    {
+     "path": "sfx/vine_cut_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/90801"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 16505,
+     "frames_added": -128,
+     "true_peak_dbtp": -8.71850229717778,
+     "loudness_lufs": -23.145463203510815,
+     "loudness_measure": "brief",
+     "bytes": 7554
+    },
+    {
+     "path": "sfx/vine_cut_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/343098"
+     ],
+     "loop": null,
+     "frames": 22757,
+     "frames_added": 0,
+     "true_peak_dbtp": -3.106221766201414,
+     "loudness_lufs": -22.690168577303954,
+     "loudness_measure": "brief",
+     "bytes": 45558
+    },
+    {
+     "path": "sfx/vine_cut_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/343098"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 22629,
+     "frames_added": -128,
+     "true_peak_dbtp": -4.106899697881535,
+     "loudness_lufs": -23.034993654839585,
+     "loudness_measure": "brief",
+     "bytes": 9501
+    },
+    {
+     "path": "sfx/vine_cut_03.wav",
+     "variant": 3,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/90801"
+     ],
+     "loop": null,
+     "frames": 19671,
+     "frames_added": 0,
+     "true_peak_dbtp": -9.915684369077987,
+     "loudness_lufs": -22.69018190171313,
+     "loudness_measure": "brief",
+     "bytes": 39386
+    },
+    {
+     "path": "sfx/vine_cut_03.ogg",
+     "variant": 3,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/90801"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 19543,
+     "frames_added": -128,
+     "true_peak_dbtp": -11.011094317636225,
+     "loudness_lufs": -23.116096419019133,
+     "loudness_measure": "brief",
+     "bytes": 7997
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/vine_cut.tres"
+   }
+  },
+  {
+   "id": "vine_grab",
+   "category": "foley",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -4.0,
+   "notes": "Catching a hanging twine liana and leaves.",
+   "files": [
+    {
+     "path": "sfx/vine_grab_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/405320"
+     ],
+     "loop": null,
+     "frames": 12243,
+     "frames_added": 0,
+     "true_peak_dbtp": -7.8618118181979,
+     "loudness_lufs": -25.690172577702604,
+     "loudness_measure": "brief",
+     "bytes": 24530
+    },
+    {
+     "path": "sfx/vine_grab_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/405320"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 13248,
+     "frames_added": 1005,
+     "true_peak_dbtp": -7.7870861074188005,
+     "loudness_lufs": -25.632353813030246,
+     "loudness_measure": "brief",
+     "bytes": 5590
+    },
+    {
+     "path": "sfx/vine_grab_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/405320"
+     ],
+     "loop": null,
+     "frames": 12243,
+     "frames_added": 0,
+     "true_peak_dbtp": -7.862524916088834,
+     "loudness_lufs": -25.69013955764535,
+     "loudness_measure": "brief",
+     "bytes": 24530
+    },
+    {
+     "path": "sfx/vine_grab_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/405320"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 13248,
+     "frames_added": 1005,
+     "true_peak_dbtp": -7.791123068175086,
+     "loudness_lufs": -25.633112144096966,
+     "loudness_measure": "brief",
+     "bytes": 5589
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/vine_grab.tres"
+   }
+  },
+  {
+   "id": "vine_swing",
+   "category": "foley",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -9.0,
+   "notes": "Airy whoosh through jungle canopy while swinging on a vine.",
+   "files": [
+    {
+     "path": "sfx/vine_swing_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "loop": null,
+     "frames": 27164,
+     "frames_added": 0,
+     "true_peak_dbtp": -19.486183387513957,
+     "loudness_lufs": -30.690170012291713,
+     "loudness_measure": "brief",
+     "bytes": 54372
+    },
+    {
+     "path": "sfx/vine_swing_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 27036,
+     "frames_added": -128,
+     "true_peak_dbtp": -19.571705664752454,
+     "loudness_lufs": -30.91105029142861,
+     "loudness_measure": "brief",
+     "bytes": 8367
+    },
+    {
+     "path": "sfx/vine_swing_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "loop": null,
+     "frames": 27054,
+     "frames_added": 0,
+     "true_peak_dbtp": -18.427988971585798,
+     "loudness_lufs": -30.690057259962618,
+     "loudness_measure": "brief",
+     "bytes": 54152
+    },
+    {
+     "path": "sfx/vine_swing_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 26926,
+     "frames_added": -128,
+     "true_peak_dbtp": -18.186619517610982,
+     "loudness_lufs": -30.96473432567797,
+     "loudness_measure": "brief",
+     "bytes": 8432
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/vine_swing.tres"
+   }
+  },
+  {
+   "id": "bow_shoot",
+   "category": "foley",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": 0.0,
+   "notes": "Crossbow release combining real bow twang with wooden latch snap.",
+   "files": [
+    {
+     "path": "sfx/bow_shoot_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/394185"
+     ],
+     "loop": null,
+     "frames": 18655,
+     "frames_added": 0,
+     "true_peak_dbtp": -1.134133695548589,
+     "loudness_lufs": -21.690143481743387,
+     "loudness_measure": "brief",
+     "bytes": 37354
+    },
+    {
+     "path": "sfx/bow_shoot_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/394185"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 18527,
+     "frames_added": -128,
+     "true_peak_dbtp": -1.7300405755751627,
+     "loudness_lufs": -22.12517669254471,
+     "loudness_measure": "brief",
+     "bytes": 8585
+    },
+    {
+     "path": "sfx/bow_shoot_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/394178"
+     ],
+     "loop": null,
+     "frames": 16321,
+     "frames_added": 0,
+     "true_peak_dbtp": -1.0100802930303063,
+     "loudness_lufs": -21.689293031756623,
+     "loudness_measure": "brief",
+     "bytes": 32686
+    },
+    {
+     "path": "sfx/bow_shoot_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/394178"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 16193,
+     "frames_added": -128,
+     "true_peak_dbtp": -1.2355794879437283,
+     "loudness_lufs": -22.059144744931903,
+     "loudness_measure": "brief",
+     "bytes": 7715
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/bow_shoot.tres"
+   }
+  },
+  {
+   "id": "bolt_stick",
+   "category": "impact",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -2.0,
+   "notes": "Wooden dowel bolt thunking firmly into cardboard wall or target.",
+   "files": [
+    {
+     "path": "sfx/bolt_stick_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/369710"
+     ],
+     "loop": null,
+     "frames": 12310,
+     "frames_added": 0,
+     "true_peak_dbtp": -4.714147754817831,
+     "loudness_lufs": -23.690164773663625,
+     "loudness_measure": "brief",
+     "bytes": 24664
+    },
+    {
+     "path": "sfx/bolt_stick_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/369710"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 12182,
+     "frames_added": -128,
+     "true_peak_dbtp": -4.804530251866481,
+     "loudness_lufs": -23.698741687496007,
+     "loudness_measure": "brief",
+     "bytes": 6059
+    },
+    {
+     "path": "sfx/bolt_stick_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/103999"
+     ],
+     "loop": null,
+     "frames": 14916,
+     "frames_added": 0,
+     "true_peak_dbtp": -4.397906679230134,
+     "loudness_lufs": -23.690146957128928,
+     "loudness_measure": "brief",
+     "bytes": 29876
+    },
+    {
+     "path": "sfx/bolt_stick_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/103999"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 14788,
+     "frames_added": -128,
+     "true_peak_dbtp": -4.6685577967098855,
+     "loudness_lufs": -23.864039277616428,
+     "loudness_measure": "brief",
+     "bytes": 6251
+    },
+    {
+     "path": "sfx/bolt_stick_03.wav",
+     "variant": 3,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/369710"
+     ],
+     "loop": null,
+     "frames": 12270,
+     "frames_added": 0,
+     "true_peak_dbtp": -4.696205592853885,
+     "loudness_lufs": -23.69018985050581,
+     "loudness_measure": "brief",
+     "bytes": 24584
+    },
+    {
+     "path": "sfx/bolt_stick_03.ogg",
+     "variant": 3,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/369710"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 12142,
+     "frames_added": -128,
+     "true_peak_dbtp": -4.863888274544693,
+     "loudness_lufs": -23.717489489402507,
+     "loudness_measure": "brief",
+     "bytes": 6090
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/bolt_stick.tres"
+   }
+  },
+  {
+   "id": "bolt_hit_enemy",
+   "category": "impact",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": 0.0,
+   "notes": "Punchy meaty cardboard-creature thwack when a crossbow bolt strikes an enemy.",
+   "files": [
+    {
+     "path": "sfx/bolt_hit_enemy_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/348244"
+     ],
+     "loop": null,
+     "frames": 16073,
+     "frames_added": 0,
+     "true_peak_dbtp": -4.2276205320193725,
+     "loudness_lufs": -21.690182710758826,
+     "loudness_measure": "brief",
+     "bytes": 32190
+    },
+    {
+     "path": "sfx/bolt_hit_enemy_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/348244"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 15945,
+     "frames_added": -128,
+     "true_peak_dbtp": -4.209994333217832,
+     "loudness_lufs": -21.68294337026123,
+     "loudness_measure": "brief",
+     "bytes": 6242
+    },
+    {
+     "path": "sfx/bolt_hit_enemy_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/332661"
+     ],
+     "loop": null,
+     "frames": 17028,
+     "frames_added": 0,
+     "true_peak_dbtp": -8.911008945326191,
+     "loudness_lufs": -21.69014809900237,
+     "loudness_measure": "brief",
+     "bytes": 34100
+    },
+    {
+     "path": "sfx/bolt_hit_enemy_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/332661"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 16900,
+     "frames_added": -128,
+     "true_peak_dbtp": -8.9914262184071,
+     "loudness_lufs": -21.70406770542556,
+     "loudness_measure": "brief",
+     "bytes": 5862
+    },
+    {
+     "path": "sfx/bolt_hit_enemy_03.wav",
+     "variant": 3,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/71274"
+     ],
+     "loop": null,
+     "frames": 18921,
+     "frames_added": 0,
+     "true_peak_dbtp": -7.0612328295816145,
+     "loudness_lufs": -21.690184646674307,
+     "loudness_measure": "brief",
+     "bytes": 37886
+    },
+    {
+     "path": "sfx/bolt_hit_enemy_03.ogg",
+     "variant": 3,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/71274"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 19904,
+     "frames_added": 983,
+     "true_peak_dbtp": -7.035876428997037,
+     "loudness_lufs": -21.70187165884488,
+     "loudness_measure": "brief",
+     "bytes": 7066
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/bolt_hit_enemy.tres"
+   }
+  },
+  {
+   "id": "enemy_hurt",
+   "category": "voice",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -2.0,
+   "notes": "Short stylized creature yelp/grunt on taking damage.",
+   "files": [
+    {
+     "path": "sfx/enemy_hurt_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/208032"
+     ],
+     "loop": null,
+     "frames": 14940,
+     "frames_added": 0,
+     "true_peak_dbtp": -5.898151389960845,
+     "loudness_lufs": -23.69017642033462,
+     "loudness_measure": "brief",
+     "bytes": 29924
+    },
+    {
+     "path": "sfx/enemy_hurt_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/208032"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 14812,
+     "frames_added": -128,
+     "true_peak_dbtp": -5.8399225437327695,
+     "loudness_lufs": -23.64099086673993,
+     "loudness_measure": "brief",
+     "bytes": 6109
+    },
+    {
+     "path": "sfx/enemy_hurt_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/208032"
+     ],
+     "loop": null,
+     "frames": 14538,
+     "frames_added": 0,
+     "true_peak_dbtp": -6.5778820304444,
+     "loudness_lufs": -23.690158087002573,
+     "loudness_measure": "brief",
+     "bytes": 29120
+    },
+    {
+     "path": "sfx/enemy_hurt_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/208032"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 14410,
+     "frames_added": -128,
+     "true_peak_dbtp": -6.725634991866789,
+     "loudness_lufs": -23.665696382365983,
+     "loudness_measure": "brief",
+     "bytes": 6199
+    },
+    {
+     "path": "sfx/enemy_hurt_03.wav",
+     "variant": 3,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/208032"
+     ],
+     "loop": null,
+     "frames": 14921,
+     "frames_added": 0,
+     "true_peak_dbtp": -5.973200612127723,
+     "loudness_lufs": -23.69014164802018,
+     "loudness_measure": "brief",
+     "bytes": 29886
+    },
+    {
+     "path": "sfx/enemy_hurt_03.ogg",
+     "variant": 3,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/208032"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 14793,
+     "frames_added": -128,
+     "true_peak_dbtp": -5.87323376375509,
+     "loudness_lufs": -23.66521708761009,
+     "loudness_measure": "brief",
+     "bytes": 6097
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/enemy_hurt.tres"
+   }
+  },
+  {
+   "id": "enemy_scream",
+   "category": "voice",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -2.0,
+   "notes": "Comical dramatic cardboard-creature defeat cry.",
+   "files": [
+    {
+     "path": "sfx/enemy_scream_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/320247"
+     ],
+     "loop": null,
+     "frames": 28046,
+     "frames_added": 0,
+     "true_peak_dbtp": -12.927560226653252,
+     "loudness_lufs": -23.69014863329385,
+     "loudness_measure": "brief",
+     "bytes": 56136
+    },
+    {
+     "path": "sfx/enemy_scream_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/320247"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 27918,
+     "frames_added": -128,
+     "true_peak_dbtp": -13.357516428058997,
+     "loudness_lufs": -23.79822469685086,
+     "loudness_measure": "brief",
+     "bytes": 8355
+    },
+    {
+     "path": "sfx/enemy_scream_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/169811"
+     ],
+     "loop": null,
+     "frames": 29755,
+     "frames_added": 0,
+     "true_peak_dbtp": -16.40835184674353,
+     "loudness_lufs": -23.690162114254907,
+     "loudness_measure": "brief",
+     "bytes": 59554
+    },
+    {
+     "path": "sfx/enemy_scream_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/169811"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 29627,
+     "frames_added": -128,
+     "true_peak_dbtp": -16.285036185958063,
+     "loudness_lufs": -23.68667708049576,
+     "loudness_measure": "brief",
+     "bytes": 8044
+    },
+    {
+     "path": "sfx/enemy_scream_03.wav",
+     "variant": 3,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/320247"
+     ],
+     "loop": null,
+     "frames": 28145,
+     "frames_added": 0,
+     "true_peak_dbtp": -12.840151021795887,
+     "loudness_lufs": -23.690215089926305,
+     "loudness_measure": "brief",
+     "bytes": 56334
+    },
+    {
+     "path": "sfx/enemy_scream_03.ogg",
+     "variant": 3,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/320247"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 28017,
+     "frames_added": -128,
+     "true_peak_dbtp": -12.905225155905702,
+     "loudness_lufs": -23.75297998276481,
+     "loudness_measure": "brief",
+     "bytes": 8339
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/enemy_scream.tres"
+   }
+  },
+  {
+   "id": "player_scream",
+   "category": "voice",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -1.0,
+   "notes": "Expressive male explorer scream when falling onto spikes/traps or being defeated.",
+   "files": [
+    {
+     "path": "sfx/player_scream_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/203594"
+     ],
+     "loop": null,
+     "frames": 36203,
+     "frames_added": 0,
+     "true_peak_dbtp": -11.053847808292153,
+     "loudness_lufs": -22.69018083701916,
+     "loudness_measure": "brief",
+     "bytes": 72450
+    },
+    {
+     "path": "sfx/player_scream_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/203594"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 36075,
+     "frames_added": -128,
+     "true_peak_dbtp": -11.16955798072613,
+     "loudness_lufs": -22.976093639358403,
+     "loudness_measure": "brief",
+     "bytes": 9829
+    },
+    {
+     "path": "sfx/player_scream_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/345450"
+     ],
+     "loop": null,
+     "frames": 38725,
+     "frames_added": 0,
+     "true_peak_dbtp": -12.252416866849561,
+     "loudness_lufs": -22.690175224347346,
+     "loudness_measure": "brief",
+     "bytes": 77494
+    },
+    {
+     "path": "sfx/player_scream_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/345450"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 38597,
+     "frames_added": -128,
+     "true_peak_dbtp": -12.369117593454785,
+     "loudness_lufs": -22.72380715207585,
+     "loudness_measure": "brief",
+     "bytes": 10541
+    },
+    {
+     "path": "sfx/player_scream_03.wav",
+     "variant": 3,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/343954"
+     ],
+     "loop": null,
+     "frames": 29542,
+     "frames_added": 0,
+     "true_peak_dbtp": -20.745245468934826,
+     "loudness_lufs": -22.690190694334525,
+     "loudness_measure": "brief",
+     "bytes": 59128
+    },
+    {
+     "path": "sfx/player_scream_03.ogg",
+     "variant": 3,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/343954"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 29414,
+     "frames_added": -128,
+     "true_peak_dbtp": -18.94552870051367,
+     "loudness_lufs": -22.985515923972745,
+     "loudness_measure": "brief",
+     "bytes": 8797
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/player_scream.tres"
+   }
+  },
+  {
+   "id": "spider_hiss",
+   "category": "voice",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -4.0,
+   "notes": "Sharp jungle spider hiss when lunging or recoiling from light.",
+   "files": [
+    {
+     "path": "sfx/spider_hiss_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/234782"
+     ],
+     "loop": null,
+     "frames": 19240,
+     "frames_added": 0,
+     "true_peak_dbtp": -13.21928394658109,
+     "loudness_lufs": -25.690137714700935,
+     "loudness_measure": "brief",
+     "bytes": 38524
+    },
+    {
+     "path": "sfx/spider_hiss_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/234782"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 19112,
+     "frames_added": -128,
+     "true_peak_dbtp": -13.56158821617004,
+     "loudness_lufs": -26.258445861356766,
+     "loudness_measure": "brief",
+     "bytes": 7625
+    },
+    {
+     "path": "sfx/spider_hiss_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/234782"
+     ],
+     "loop": null,
+     "frames": 18644,
+     "frames_added": 0,
+     "true_peak_dbtp": -13.428489750401065,
+     "loudness_lufs": -25.690131631764654,
+     "loudness_measure": "brief",
+     "bytes": 37332
+    },
+    {
+     "path": "sfx/spider_hiss_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/234782"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 18516,
+     "frames_added": -128,
+     "true_peak_dbtp": -14.088672409882028,
+     "loudness_lufs": -26.18681241171783,
+     "loudness_measure": "brief",
+     "bytes": 7586
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/spider_hiss.tres"
+   }
+  },
+  {
+   "id": "guardian_cry",
+   "category": "voice",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -2.0,
+   "notes": "Low fierce temple guardian war grunt on attack windup.",
+   "files": [
+    {
+     "path": "sfx/guardian_cry_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/372535"
+     ],
+     "loop": null,
+     "frames": 28099,
+     "frames_added": 0,
+     "true_peak_dbtp": -10.297612457830605,
+     "loudness_lufs": -23.690187003970582,
+     "loudness_measure": "brief",
+     "bytes": 56242
+    },
+    {
+     "path": "sfx/guardian_cry_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/372535"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 27971,
+     "frames_added": -128,
+     "true_peak_dbtp": -10.552961938096573,
+     "loudness_lufs": -23.74214717586764,
+     "loudness_measure": "brief",
+     "bytes": 7513
+    },
+    {
+     "path": "sfx/guardian_cry_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/372535"
+     ],
+     "loop": null,
+     "frames": 28076,
+     "frames_added": 0,
+     "true_peak_dbtp": -10.433913744375714,
+     "loudness_lufs": -23.690141059393223,
+     "loudness_measure": "brief",
+     "bytes": 56196
+    },
+    {
+     "path": "sfx/guardian_cry_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/372535"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 28992,
+     "frames_added": 916,
+     "true_peak_dbtp": -10.694156649365663,
+     "loudness_lufs": -23.77925938358819,
+     "loudness_measure": "brief",
+     "bytes": 7556
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/guardian_cry.tres"
+   }
+  },
+  {
+   "id": "bat_screech",
+   "category": "voice",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -4.0,
+   "notes": "High chirping cave bat screech on swoop or flashlight recoil.",
+   "files": [
+    {
+     "path": "sfx/bat_screech_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/288941"
+     ],
+     "loop": null,
+     "frames": 16780,
+     "frames_added": 0,
+     "true_peak_dbtp": -13.131078366408605,
+     "loudness_lufs": -25.69014677241625,
+     "loudness_measure": "brief",
+     "bytes": 33604
+    },
+    {
+     "path": "sfx/bat_screech_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/288941"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 17728,
+     "frames_added": 948,
+     "true_peak_dbtp": -13.137478084374932,
+     "loudness_lufs": -26.032304683953274,
+     "loudness_measure": "brief",
+     "bytes": 7167
+    },
+    {
+     "path": "sfx/bat_screech_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/288941"
+     ],
+     "loop": null,
+     "frames": 17037,
+     "frames_added": 0,
+     "true_peak_dbtp": -13.092469598174208,
+     "loudness_lufs": -25.690169842536264,
+     "loudness_measure": "brief",
+     "bytes": 34118
+    },
+    {
+     "path": "sfx/bat_screech_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/288941"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 16909,
+     "frames_added": -128,
+     "true_peak_dbtp": -13.697187733696268,
+     "loudness_lufs": -26.154876385518744,
+     "loudness_measure": "brief",
+     "bytes": 7137
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/bat_screech.tres"
+   }
+  },
+  {
+   "id": "beetle_clack",
+   "category": "foley",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -3.0,
+   "notes": "Crisp chitinous shell clack when cave beetle charges.",
+   "files": [
+    {
+     "path": "sfx/beetle_clack_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/338219"
+     ],
+     "loop": null,
+     "frames": 12401,
+     "frames_added": 0,
+     "true_peak_dbtp": -6.3928338744291535,
+     "loudness_lufs": -24.690160129218278,
+     "loudness_measure": "brief",
+     "bytes": 24846
+    },
+    {
+     "path": "sfx/beetle_clack_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/338219"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 13376,
+     "frames_added": 975,
+     "true_peak_dbtp": -6.661395589526682,
+     "loudness_lufs": -24.91654674951185,
+     "loudness_measure": "brief",
+     "bytes": 6658
+    },
+    {
+     "path": "sfx/beetle_clack_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/338220"
+     ],
+     "loop": null,
+     "frames": 11307,
+     "frames_added": 0,
+     "true_peak_dbtp": -4.419043455319828,
+     "loudness_lufs": -24.6901712877287,
+     "loudness_measure": "brief",
+     "bytes": 22658
+    },
+    {
+     "path": "sfx/beetle_clack_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/338220"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 11179,
+     "frames_added": -128,
+     "true_peak_dbtp": -4.023088311194719,
+     "loudness_lufs": -24.743640102174556,
+     "loudness_measure": "brief",
+     "bytes": 6539
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/beetle_clack.tres"
+   }
+  },
+  {
+   "id": "chomper_snap",
+   "category": "impact",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -1.0,
+   "notes": "Crunchy snap-paper flytrap jaw clamping shut.",
+   "files": [
+    {
+     "path": "sfx/chomper_snap_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/382660",
+      "fsd50k-eval/403645"
+     ],
+     "loop": null,
+     "frames": 15445,
+     "frames_added": 0,
+     "true_peak_dbtp": -5.652700299242282,
+     "loudness_lufs": -22.690156099900474,
+     "loudness_measure": "brief",
+     "bytes": 30934
+    },
+    {
+     "path": "sfx/chomper_snap_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/382660",
+      "fsd50k-eval/403645"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 16448,
+     "frames_added": 1003,
+     "true_peak_dbtp": -5.655966083620982,
+     "loudness_lufs": -22.758158816882375,
+     "loudness_measure": "brief",
+     "bytes": 7816
+    },
+    {
+     "path": "sfx/chomper_snap_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/382660",
+      "fsd50k-eval/403645"
+     ],
+     "loop": null,
+     "frames": 15423,
+     "frames_added": 0,
+     "true_peak_dbtp": -5.692024441469062,
+     "loudness_lufs": -22.69015310586357,
+     "loudness_measure": "brief",
+     "bytes": 30890
+    },
+    {
+     "path": "sfx/chomper_snap_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/382660",
+      "fsd50k-eval/403645"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 15295,
+     "frames_added": -128,
+     "true_peak_dbtp": -5.7064142202909265,
+     "loudness_lufs": -22.860114521080266,
+     "loudness_measure": "brief",
+     "bytes": 7578
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/chomper_snap.tres"
+   }
+  },
+  {
+   "id": "hornet_buzz",
+   "category": "foley",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -7.0,
+   "notes": "Close buzzing origami wasp wings while patrolling or hovering.",
+   "files": [
+    {
+     "path": "sfx/hornet_buzz_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/398487"
+     ],
+     "loop": null,
+     "frames": 33860,
+     "frames_added": 0,
+     "true_peak_dbtp": -16.791722353329376,
+     "loudness_lufs": -28.690116529980536,
+     "loudness_measure": "brief",
+     "bytes": 67764
+    },
+    {
+     "path": "sfx/hornet_buzz_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/398487"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 33732,
+     "frames_added": -128,
+     "true_peak_dbtp": -16.827790197767825,
+     "loudness_lufs": -28.704710319281542,
+     "loudness_measure": "brief",
+     "bytes": 11586
+    },
+    {
+     "path": "sfx/hornet_buzz_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/398486"
+     ],
+     "loop": null,
+     "frames": 33733,
+     "frames_added": 0,
+     "true_peak_dbtp": -14.95292083639567,
+     "loudness_lufs": -28.690152413263863,
+     "loudness_measure": "brief",
+     "bytes": 67510
+    },
+    {
+     "path": "sfx/hornet_buzz_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/398486"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 33605,
+     "frames_added": -128,
+     "true_peak_dbtp": -15.193369447543292,
+     "loudness_lufs": -28.706823020149347,
+     "loudness_measure": "brief",
+     "bytes": 11720
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/hornet_buzz.tres"
+   }
+  },
+  {
+   "id": "hornet_sting",
+   "category": "impact",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -2.0,
+   "notes": "Sharp darting wasp sting dive and needle prick.",
+   "files": [
+    {
+     "path": "sfx/hornet_sting_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "loop": null,
+     "frames": 15223,
+     "frames_added": 0,
+     "true_peak_dbtp": -7.646004587246877,
+     "loudness_lufs": -23.690072148899656,
+     "loudness_measure": "brief",
+     "bytes": 30490
+    },
+    {
+     "path": "sfx/hornet_sting_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 15095,
+     "frames_added": -128,
+     "true_peak_dbtp": -9.62890201679117,
+     "loudness_lufs": -24.10802974371794,
+     "loudness_measure": "brief",
+     "bytes": 6792
+    },
+    {
+     "path": "sfx/hornet_sting_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "loop": null,
+     "frames": 16279,
+     "frames_added": 0,
+     "true_peak_dbtp": -8.52449294908994,
+     "loudness_lufs": -23.69021863689168,
+     "loudness_measure": "brief",
+     "bytes": 32602
+    },
+    {
+     "path": "sfx/hornet_sting_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 16151,
+     "frames_added": -128,
+     "true_peak_dbtp": -8.881050622617757,
+     "loudness_lufs": -24.025257961375484,
+     "loudness_measure": "brief",
+     "bytes": 6821
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/hornet_sting.tres"
+   }
+  },
+  {
+   "id": "hornet_die",
+   "category": "voice",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -3.0,
+   "notes": "Descending sputter-buzz pop when an origami wasp is defeated.",
+   "files": [
+    {
+     "path": "sfx/hornet_die_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/398486"
+     ],
+     "loop": null,
+     "frames": 21108,
+     "frames_added": 0,
+     "true_peak_dbtp": -9.951243288232261,
+     "loudness_lufs": -24.69016851586392,
+     "loudness_measure": "brief",
+     "bytes": 42260
+    },
+    {
+     "path": "sfx/hornet_die_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/398486"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 22080,
+     "frames_added": 972,
+     "true_peak_dbtp": -9.982328103888625,
+     "loudness_lufs": -24.667063423409527,
+     "loudness_measure": "brief",
+     "bytes": 9781
+    },
+    {
+     "path": "sfx/hornet_die_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/398486"
+     ],
+     "loop": null,
+     "frames": 21227,
+     "frames_added": 0,
+     "true_peak_dbtp": -9.942503541049488,
+     "loudness_lufs": -24.690164001729475,
+     "loudness_measure": "brief",
+     "bytes": 42498
+    },
+    {
+     "path": "sfx/hornet_die_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/398486"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 21099,
+     "frames_added": -128,
+     "true_peak_dbtp": -9.930331399181467,
+     "loudness_lufs": -24.695715058904153,
+     "loudness_measure": "brief",
+     "bytes": 9811
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/hornet_die.tres"
+   }
+  },
+  {
+   "id": "bug_die",
+   "category": "impact",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -2.0,
+   "notes": "Crisp chitinous pop-squish when a beetle is defeated.",
+   "files": [
+    {
+     "path": "sfx/bug_die_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/369122"
+     ],
+     "loop": null,
+     "frames": 18243,
+     "frames_added": 0,
+     "true_peak_dbtp": -7.3793347763392525,
+     "loudness_lufs": -23.690186882133386,
+     "loudness_measure": "brief",
+     "bytes": 36530
+    },
+    {
+     "path": "sfx/bug_die_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/369122"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 18115,
+     "frames_added": -128,
+     "true_peak_dbtp": -7.032298477728725,
+     "loudness_lufs": -23.720667931774628,
+     "loudness_measure": "brief",
+     "bytes": 6551
+    },
+    {
+     "path": "sfx/bug_die_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/369122"
+     ],
+     "loop": null,
+     "frames": 18173,
+     "frames_added": 0,
+     "true_peak_dbtp": -7.411100509722116,
+     "loudness_lufs": -23.690162925438134,
+     "loudness_measure": "brief",
+     "bytes": 36390
+    },
+    {
+     "path": "sfx/bug_die_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/369122"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 19136,
+     "frames_added": 963,
+     "true_peak_dbtp": -7.49114483804997,
+     "loudness_lufs": -23.76853650793936,
+     "loudness_measure": "brief",
+     "bytes": 6561
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/bug_die.tres"
+   }
+  },
+  {
+   "id": "spider_squish",
+   "category": "impact",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -1.0,
+   "notes": "Juicy cardboard-splat squish when a jungle or cave spider is defeated.",
+   "files": [
+    {
+     "path": "sfx/spider_squish_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/360942"
+     ],
+     "loop": null,
+     "frames": 17611,
+     "frames_added": 0,
+     "true_peak_dbtp": -7.632284593937082,
+     "loudness_lufs": -22.69017012510106,
+     "loudness_measure": "brief",
+     "bytes": 35266
+    },
+    {
+     "path": "sfx/spider_squish_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/360942"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 17483,
+     "frames_added": -128,
+     "true_peak_dbtp": -7.395658810497822,
+     "loudness_lufs": -22.831977312392,
+     "loudness_measure": "brief",
+     "bytes": 7220
+    },
+    {
+     "path": "sfx/spider_squish_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/361030"
+     ],
+     "loop": null,
+     "frames": 20270,
+     "frames_added": 0,
+     "true_peak_dbtp": -7.722719334005594,
+     "loudness_lufs": -22.690160743281062,
+     "loudness_measure": "brief",
+     "bytes": 40584
+    },
+    {
+     "path": "sfx/spider_squish_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/361030"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 20142,
+     "frames_added": -128,
+     "true_peak_dbtp": -8.468234680099549,
+     "loudness_lufs": -22.923758530217558,
+     "loudness_measure": "brief",
+     "bytes": 7337
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/spider_squish.tres"
+   }
+  },
+  {
+   "id": "dart_deflect",
+   "category": "impact",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": 0.0,
+   "notes": "Crisp metallic machete ping deflecting an incoming enemy blowdart.",
+   "files": [
+    {
+     "path": "sfx/dart_deflect_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/326802"
+     ],
+     "loop": null,
+     "frames": 16376,
+     "frames_added": 0,
+     "true_peak_dbtp": -6.015875227055777,
+     "loudness_lufs": -21.69015284903858,
+     "loudness_measure": "brief",
+     "bytes": 32796
+    },
+    {
+     "path": "sfx/dart_deflect_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/326802"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 16248,
+     "frames_added": -128,
+     "true_peak_dbtp": -6.820717704542907,
+     "loudness_lufs": -22.064033106681162,
+     "loudness_measure": "brief",
+     "bytes": 7602
+    },
+    {
+     "path": "sfx/dart_deflect_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/118799"
+     ],
+     "loop": null,
+     "frames": 14516,
+     "frames_added": 0,
+     "true_peak_dbtp": -7.280429862567627,
+     "loudness_lufs": -21.690170823850654,
+     "loudness_measure": "brief",
+     "bytes": 29076
+    },
+    {
+     "path": "sfx/dart_deflect_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/118799"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 14388,
+     "frames_added": -128,
+     "true_peak_dbtp": -7.58147545473972,
+     "loudness_lufs": -21.86893728682496,
+     "loudness_measure": "brief",
+     "bytes": 6954
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/dart_deflect.tres"
+   }
+  },
+  {
+   "id": "totem_crumble",
+   "category": "impact",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -2.0,
+   "notes": "Hollow wooden and cardboard clatter when a carved tiki totem collapses.",
+   "files": [
+    {
+     "path": "sfx/totem_crumble_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/349265"
+     ],
+     "loop": null,
+     "frames": 27632,
+     "frames_added": 0,
+     "true_peak_dbtp": -7.279573132978334,
+     "loudness_lufs": -23.690157959595062,
+     "loudness_measure": "brief",
+     "bytes": 55308
+    },
+    {
+     "path": "sfx/totem_crumble_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/349265"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 28608,
+     "frames_added": 976,
+     "true_peak_dbtp": -7.283267723419541,
+     "loudness_lufs": -23.667767653519476,
+     "loudness_measure": "brief",
+     "bytes": 7606
+    },
+    {
+     "path": "sfx/totem_crumble_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/349264"
+     ],
+     "loop": null,
+     "frames": 21174,
+     "frames_added": 0,
+     "true_peak_dbtp": -7.280186002242168,
+     "loudness_lufs": -23.69014848612326,
+     "loudness_measure": "brief",
+     "bytes": 42392
+    },
+    {
+     "path": "sfx/totem_crumble_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/349264"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 21046,
+     "frames_added": -128,
+     "true_peak_dbtp": -7.26678337452508,
+     "loudness_lufs": -23.67075812563035,
+     "loudness_measure": "brief",
+     "bytes": 6513
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/totem_crumble.tres"
+   }
+  },
+  {
+   "id": "blowpipe_fire",
+   "category": "foley",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -2.0,
+   "notes": "Sharp hunter bamboo blowgun puff launching an aimed poison dart.",
+   "files": [
+    {
+     "path": "sfx/blowpipe_fire_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "loop": null,
+     "frames": 16193,
+     "frames_added": 0,
+     "true_peak_dbtp": -10.219874407154471,
+     "loudness_lufs": -23.690174134665344,
+     "loudness_measure": "brief",
+     "bytes": 32430
+    },
+    {
+     "path": "sfx/blowpipe_fire_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 16065,
+     "frames_added": -128,
+     "true_peak_dbtp": -10.839197615085897,
+     "loudness_lufs": -24.191895415211054,
+     "loudness_measure": "brief",
+     "bytes": 6647
+    },
+    {
+     "path": "sfx/blowpipe_fire_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "loop": null,
+     "frames": 16099,
+     "frames_added": 0,
+     "true_peak_dbtp": -10.157779163704944,
+     "loudness_lufs": -23.690173943112903,
+     "loudness_measure": "brief",
+     "bytes": 32242
+    },
+    {
+     "path": "sfx/blowpipe_fire_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 15971,
+     "frames_added": -128,
+     "true_peak_dbtp": -10.67865401395144,
+     "loudness_lufs": -24.005738911181194,
+     "loudness_measure": "brief",
+     "bytes": 6626
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/blowpipe_fire.tres"
+   }
+  },
+  {
+   "id": "jeep_engine",
+   "category": "foley",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": 0.0,
+   "notes": "Audible off-road 4x4 engine ignition and mid-range chug driving into the clearing.",
+   "files": [
+    {
+     "path": "sfx/jeep_engine_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/242740",
+      "fsd50k-dev/50896"
+     ],
+     "loop": null,
+     "frames": 80116,
+     "frames_added": 0,
+     "true_peak_dbtp": -11.530412630569524,
+     "loudness_lufs": -21.690176363713494,
+     "loudness_measure": "brief",
+     "bytes": 160276
+    },
+    {
+     "path": "sfx/jeep_engine_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/242740",
+      "fsd50k-dev/50896"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 80116,
+     "frames_added": 0,
+     "true_peak_dbtp": -11.52026530479066,
+     "loudness_lufs": -21.671494830749882,
+     "loudness_measure": "brief",
+     "bytes": 18380
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ]
+   }
+  },
+  {
+   "id": "jeep_brake",
+   "category": "foley",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -3.0,
+   "notes": "Gravel tire skid and suspension bounce stopping before the fallen trunk.",
+   "files": [
+    {
+     "path": "sfx/jeep_brake_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/174936"
+     ],
+     "loop": null,
+     "frames": 31649,
+     "frames_added": 0,
+     "true_peak_dbtp": -8.496594718896826,
+     "loudness_lufs": -24.69018874326684,
+     "loudness_measure": "brief",
+     "bytes": 63342
+    },
+    {
+     "path": "sfx/jeep_brake_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/174936"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 31521,
+     "frames_added": -128,
+     "true_peak_dbtp": -8.38430511327292,
+     "loudness_lufs": -24.611665637954264,
+     "loudness_measure": "brief",
+     "bytes": 8805
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ]
+   }
+  },
+  {
+   "id": "bridge_snap",
+   "category": "impact",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -1.0,
+   "notes": "Wooden suspension bridge planks cracking and collapsing into the gorge.",
+   "files": [
+    {
+     "path": "sfx/bridge_snap_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/403645"
+     ],
+     "loop": null,
+     "frames": 19024,
+     "frames_added": 0,
+     "true_peak_dbtp": -6.149256624909764,
+     "loudness_lufs": -22.690154831472288,
+     "loudness_measure": "brief",
+     "bytes": 38092
+    },
+    {
+     "path": "sfx/bridge_snap_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/403645"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 18896,
+     "frames_added": -128,
+     "true_peak_dbtp": -7.0343426947372665,
+     "loudness_lufs": -22.78830876893896,
+     "loudness_measure": "brief",
+     "bytes": 9656
+    },
+    {
+     "path": "sfx/bridge_snap_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/354102"
+     ],
+     "loop": null,
+     "frames": 17450,
+     "frames_added": 0,
+     "true_peak_dbtp": -5.685536045362985,
+     "loudness_lufs": -22.690169862948608,
+     "loudness_measure": "brief",
+     "bytes": 34944
+    },
+    {
+     "path": "sfx/bridge_snap_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/354102"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 17322,
+     "frames_added": -128,
+     "true_peak_dbtp": -5.639617618313415,
+     "loudness_lufs": -22.59438385037244,
+     "loudness_measure": "brief",
+     "bytes": 7847
+    },
+    {
+     "path": "sfx/bridge_snap_03.wav",
+     "variant": 3,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/354097"
+     ],
+     "loop": null,
+     "frames": 17631,
+     "frames_added": 0,
+     "true_peak_dbtp": -5.669850756839505,
+     "loudness_lufs": -22.690164380762862,
+     "loudness_measure": "brief",
+     "bytes": 35306
+    },
+    {
+     "path": "sfx/bridge_snap_03.ogg",
+     "variant": 3,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/354097"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 17503,
+     "frames_added": -128,
+     "true_peak_dbtp": -5.589645491359578,
+     "loudness_lufs": -22.622204534424124,
+     "loudness_measure": "brief",
+     "bytes": 7755
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/bridge_snap.tres"
+   }
+  },
+  {
+   "id": "slope_slide",
+   "category": "foley",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -6.0,
+   "notes": "Fast rustling leaf-and-gravel toboggan whoosh sliding down jungle slope.",
+   "files": [
+    {
+     "path": "sfx/slope_slide_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/174936"
+     ],
+     "loop": null,
+     "frames": 30324,
+     "frames_added": 0,
+     "true_peak_dbtp": -11.10517023528369,
+     "loudness_lufs": -27.69018531727986,
+     "loudness_measure": "brief",
+     "bytes": 60692
+    },
+    {
+     "path": "sfx/slope_slide_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/174936"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 31296,
+     "frames_added": 972,
+     "true_peak_dbtp": -11.466289290507738,
+     "loudness_lufs": -28.03491583993097,
+     "loudness_measure": "brief",
+     "bytes": 9457
+    },
+    {
+     "path": "sfx/slope_slide_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/174936"
+     ],
+     "loop": null,
+     "frames": 32161,
+     "frames_added": 0,
+     "true_peak_dbtp": -17.02476599747428,
+     "loudness_lufs": -27.690205843727394,
+     "loudness_measure": "brief",
+     "bytes": 64366
+    },
+    {
+     "path": "sfx/slope_slide_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/174936"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 32033,
+     "frames_added": -128,
+     "true_peak_dbtp": -16.80244234977948,
+     "loudness_lufs": -28.13370264095516,
+     "loudness_measure": "brief",
+     "bytes": 9755
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/slope_slide.tres"
+   }
+  },
+  {
+   "id": "water_splash",
+   "category": "impact",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -1.0,
+   "notes": "Big buoyant cardboard raft splashdown at the bottom of a waterfall.",
+   "files": [
+    {
+     "path": "sfx/water_splash_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/420223"
+     ],
+     "loop": null,
+     "frames": 44295,
+     "frames_added": 0,
+     "true_peak_dbtp": -12.650353063412986,
+     "loudness_lufs": -22.690174022743726,
+     "loudness_measure": "brief",
+     "bytes": 88634
+    },
+    {
+     "path": "sfx/water_splash_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/420223"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 44167,
+     "frames_added": -128,
+     "true_peak_dbtp": -12.70557397686376,
+     "loudness_lufs": -23.066489416498857,
+     "loudness_measure": "brief",
+     "bytes": 14174
+    },
+    {
+     "path": "sfx/water_splash_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/243519"
+     ],
+     "loop": null,
+     "frames": 38120,
+     "frames_added": 0,
+     "true_peak_dbtp": -6.953013292283171,
+     "loudness_lufs": -22.690146345134472,
+     "loudness_measure": "brief",
+     "bytes": 76284
+    },
+    {
+     "path": "sfx/water_splash_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/243519"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 37992,
+     "frames_added": -128,
+     "true_peak_dbtp": -6.824954237692735,
+     "loudness_lufs": -22.613286988301283,
+     "loudness_measure": "brief",
+     "bytes": 11921
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/water_splash.tres"
+   }
+  },
+  {
+   "id": "waterfall_roar",
+   "category": "foley",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -4.0,
+   "notes": "Rushing cavern waterfall plunge swell while dropping on the raft.",
+   "files": [
+    {
+     "path": "sfx/waterfall_roar_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/179361"
+     ],
+     "loop": null,
+     "frames": 57112,
+     "frames_added": 0,
+     "true_peak_dbtp": -12.249976459843449,
+     "loudness_lufs": -25.69015792432383,
+     "loudness_measure": "brief",
+     "bytes": 114268
+    },
+    {
+     "path": "sfx/waterfall_roar_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/179361"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 57112,
+     "frames_added": 0,
+     "true_peak_dbtp": -12.447592957848936,
+     "loudness_lufs": -26.002536644400188,
+     "loudness_measure": "brief",
+     "bytes": 14666
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ]
+   }
+  },
+  {
+   "id": "bolt_pickup",
+   "category": "ui",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -3.0,
+   "notes": "Snappy wooden pop picking a bolt back into the quiver.",
+   "files": [
+    {
+     "path": "sfx/bolt_pickup_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "loop": null,
+     "frames": 16330,
+     "frames_added": 0,
+     "true_peak_dbtp": -12.619435342106629,
+     "loudness_lufs": -24.690189097534546,
+     "loudness_measure": "brief",
+     "bytes": 32704
+    },
+    {
+     "path": "sfx/bolt_pickup_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 16202,
+     "frames_added": -128,
+     "true_peak_dbtp": -12.56708097445187,
+     "loudness_lufs": -24.68403309764765,
+     "loudness_measure": "brief",
+     "bytes": 5827
+    },
+    {
+     "path": "sfx/bolt_pickup_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "loop": null,
+     "frames": 15527,
+     "frames_added": 0,
+     "true_peak_dbtp": -11.794095741182772,
+     "loudness_lufs": -24.69016154571936,
+     "loudness_measure": "brief",
+     "bytes": 31098
+    },
+    {
+     "path": "sfx/bolt_pickup_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 15399,
+     "frames_added": -128,
+     "true_peak_dbtp": -11.840694084158498,
+     "loudness_lufs": -24.66263376305746,
+     "loudness_measure": "brief",
+     "bytes": 5829
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/bolt_pickup.tres"
+   }
+  },
+  {
+   "id": "dry_fire",
+   "category": "ui",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -4.0,
+   "notes": "Empty crossbow latch click.",
+   "files": [
+    {
+     "path": "sfx/dry_fire_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/414763"
+     ],
+     "loop": null,
+     "frames": 9317,
+     "frames_added": 0,
+     "true_peak_dbtp": -20.777972694916386,
+     "loudness_lufs": -25.690260125669464,
+     "loudness_measure": "brief",
+     "bytes": 18678
+    },
+    {
+     "path": "sfx/dry_fire_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/414763"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 9189,
+     "frames_added": -128,
+     "true_peak_dbtp": -86.00072617785123,
+     "loudness_lufs": -109.67768548532291,
+     "loudness_measure": "brief",
+     "bytes": 4146
+    },
+    {
+     "path": "sfx/dry_fire_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/414763"
+     ],
+     "loop": null,
+     "frames": 12316,
+     "frames_added": 0,
+     "true_peak_dbtp": -14.549686409786325,
+     "loudness_lufs": -25.690176504330605,
+     "loudness_measure": "brief",
+     "bytes": 24676
+    },
+    {
+     "path": "sfx/dry_fire_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/414763"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 12188,
+     "frames_added": -128,
+     "true_peak_dbtp": -15.382652821966325,
+     "loudness_lufs": -48.68944917083714,
+     "loudness_measure": "brief",
+     "bytes": 5338
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/dry_fire.tres"
+   }
+  },
+  {
+   "id": "flashlight_click",
+   "category": "foley",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -3.0,
+   "notes": "Tactile mechanical flashlight thumb-switch click.",
+   "files": [
+    {
+     "path": "sfx/flashlight_click_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/242866"
+     ],
+     "loop": null,
+     "frames": 15245,
+     "frames_added": 0,
+     "true_peak_dbtp": -9.038388881665147,
+     "loudness_lufs": -24.69012812554492,
+     "loudness_measure": "brief",
+     "bytes": 30534
+    },
+    {
+     "path": "sfx/flashlight_click_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/242866"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 15117,
+     "frames_added": -128,
+     "true_peak_dbtp": -10.117526534608789,
+     "loudness_lufs": -25.18014560657574,
+     "loudness_measure": "brief",
+     "bytes": 7167
+    },
+    {
+     "path": "sfx/flashlight_click_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/414763"
+     ],
+     "loop": null,
+     "frames": 8801,
+     "frames_added": 0,
+     "true_peak_dbtp": -18.51875295018969,
+     "loudness_lufs": -24.69012269658161,
+     "loudness_measure": "brief",
+     "bytes": 17646
+    },
+    {
+     "path": "sfx/flashlight_click_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/414763"
+     ],
+     "time_shift_ms": -80.70833333333333,
+     "loop": null,
+     "frames": 9792,
+     "frames_added": 991,
+     "true_peak_dbtp": -95.85613187660441,
+     "loudness_lufs": -120.64307211933563,
+     "loudness_measure": "brief",
+     "bytes": 4149
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/flashlight_click.tres"
+   }
+  },
+  {
+   "id": "door",
+   "category": "foley",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -2.0,
+   "notes": "Cardboard temple shutter sliding shut.",
+   "files": [
+    {
+     "path": "sfx/door_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/378278"
+     ],
+     "loop": null,
+     "frames": 19907,
+     "frames_added": 0,
+     "true_peak_dbtp": -7.973334335946963,
+     "loudness_lufs": -23.690152967413763,
+     "loudness_measure": "brief",
+     "bytes": 39858
+    },
+    {
+     "path": "sfx/door_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/378278"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 19779,
+     "frames_added": -128,
+     "true_peak_dbtp": -7.850350486081323,
+     "loudness_lufs": -23.59084045518973,
+     "loudness_measure": "brief",
+     "bytes": 6493
+    },
+    {
+     "path": "sfx/door_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/378278"
+     ],
+     "loop": null,
+     "frames": 19896,
+     "frames_added": 0,
+     "true_peak_dbtp": -8.005255564939972,
+     "loudness_lufs": -23.690150155105048,
+     "loudness_measure": "brief",
+     "bytes": 39836
+    },
+    {
+     "path": "sfx/door_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/378278"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 20800,
+     "frames_added": 904,
+     "true_peak_dbtp": -7.900352280103272,
+     "loudness_lufs": -23.611795282616942,
+     "loudness_measure": "brief",
+     "bytes": 6460
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/door.tres"
+   }
+  },
+  {
+   "id": "paper_fold",
+   "category": "foley",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -3.0,
+   "notes": "Crisp cardboard & kraft paper unfolding like a pop-up book.",
+   "files": [
+    {
+     "path": "sfx/paper_fold_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/405320"
+     ],
+     "loop": null,
+     "frames": 21665,
+     "frames_added": 0,
+     "true_peak_dbtp": -2.1497794588115045,
+     "loudness_lufs": -24.690153823598557,
+     "loudness_measure": "brief",
+     "bytes": 43374
+    },
+    {
+     "path": "sfx/paper_fold_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/405320"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 21537,
+     "frames_added": -128,
+     "true_peak_dbtp": -2.100246558139976,
+     "loudness_lufs": -25.199824008803652,
+     "loudness_measure": "brief",
+     "bytes": 9655
+    },
+    {
+     "path": "sfx/paper_fold_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/405320"
+     ],
+     "loop": null,
+     "frames": 19701,
+     "frames_added": 0,
+     "true_peak_dbtp": -1.0855136196984783,
+     "loudness_lufs": -24.69014814022431,
+     "loudness_measure": "brief",
+     "bytes": 39446
+    },
+    {
+     "path": "sfx/paper_fold_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/405320"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 19573,
+     "frames_added": -128,
+     "true_peak_dbtp": -1.6717529864030563,
+     "loudness_lufs": -25.040351726969842,
+     "loudness_measure": "brief",
+     "bytes": 9156
+    },
+    {
+     "path": "sfx/paper_fold_03.wav",
+     "variant": 3,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/405320"
+     ],
+     "loop": null,
+     "frames": 21287,
+     "frames_added": 0,
+     "true_peak_dbtp": -2.5464144056616793,
+     "loudness_lufs": -24.690159954679867,
+     "loudness_measure": "brief",
+     "bytes": 42618
+    },
+    {
+     "path": "sfx/paper_fold_03.ogg",
+     "variant": 3,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/405320"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 21159,
+     "frames_added": -128,
+     "true_peak_dbtp": -2.8346977786860124,
+     "loudness_lufs": -25.16157035082581,
+     "loudness_measure": "brief",
+     "bytes": 9753
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/paper_fold.tres"
+   }
+  },
+  {
+   "id": "cardboard_pop",
+   "category": "foley",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -5.0,
+   "notes": "Hollow cardboard cutout locking upright.",
+   "files": [
+    {
+     "path": "sfx/cardboard_pop_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/330523"
+     ],
+     "loop": null,
+     "frames": 14320,
+     "frames_added": 0,
+     "true_peak_dbtp": -10.888861564015253,
+     "loudness_lufs": -26.69016952964723,
+     "loudness_measure": "brief",
+     "bytes": 28684
+    },
+    {
+     "path": "sfx/cardboard_pop_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/330523"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 14192,
+     "frames_added": -128,
+     "true_peak_dbtp": -10.944007159053815,
+     "loudness_lufs": -26.671775255602192,
+     "loudness_measure": "brief",
+     "bytes": 5161
+    },
+    {
+     "path": "sfx/cardboard_pop_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/330523"
+     ],
+     "loop": null,
+     "frames": 13496,
+     "frames_added": 0,
+     "true_peak_dbtp": -10.798230350490385,
+     "loudness_lufs": -26.690135891065296,
+     "loudness_measure": "brief",
+     "bytes": 27036
+    },
+    {
+     "path": "sfx/cardboard_pop_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/330523"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 13368,
+     "frames_added": -128,
+     "true_peak_dbtp": -10.778735784125859,
+     "loudness_lufs": -26.709766854625713,
+     "loudness_measure": "brief",
+     "bytes": 5125
+    },
+    {
+     "path": "sfx/cardboard_pop_03.wav",
+     "variant": 3,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/330523"
+     ],
+     "loop": null,
+     "frames": 13971,
+     "frames_added": 0,
+     "true_peak_dbtp": -10.828712937516666,
+     "loudness_lufs": -26.690193963740143,
+     "loudness_measure": "brief",
+     "bytes": 27986
+    },
+    {
+     "path": "sfx/cardboard_pop_03.ogg",
+     "variant": 3,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/330523"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 14912,
+     "frames_added": 941,
+     "true_peak_dbtp": -11.030742127203755,
+     "loudness_lufs": -26.708703622910278,
+     "loudness_measure": "brief",
+     "bytes": 5146
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/cardboard_pop.tres"
+   }
+  },
+  {
+   "id": "switch_hit",
+   "category": "impact",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -1.0,
+   "notes": "Ancient cardboard gear switch clunking into motion with chime.",
+   "files": [
+    {
+     "path": "sfx/switch_hit_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/154465"
+     ],
+     "loop": null,
+     "frames": 33198,
+     "frames_added": 0,
+     "true_peak_dbtp": -12.359404970004439,
+     "loudness_lufs": -22.690135517399575,
+     "loudness_measure": "brief",
+     "bytes": 66440
+    },
+    {
+     "path": "sfx/switch_hit_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/154465"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 33070,
+     "frames_added": -128,
+     "true_peak_dbtp": -12.29392938284132,
+     "loudness_lufs": -22.658816415824116,
+     "loudness_measure": "brief",
+     "bytes": 7389
+    },
+    {
+     "path": "sfx/switch_hit_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/154465"
+     ],
+     "loop": null,
+     "frames": 35829,
+     "frames_added": 0,
+     "true_peak_dbtp": -11.973415189802239,
+     "loudness_lufs": -22.690168340146183,
+     "loudness_measure": "brief",
+     "bytes": 71702
+    },
+    {
+     "path": "sfx/switch_hit_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-eval/154465"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 35701,
+     "frames_added": -128,
+     "true_peak_dbtp": -11.812714245500985,
+     "loudness_lufs": -22.66490756557908,
+     "loudness_measure": "brief",
+     "bytes": 7712
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/switch_hit.tres"
+   }
+  },
+  {
+   "id": "coin",
+   "category": "magic",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -3.0,
+   "notes": "Embossed brass-paper sun coin chime and clink.",
+   "files": [
+    {
+     "path": "sfx/coin_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/368203"
+     ],
+     "loop": null,
+     "frames": 23600,
+     "frames_added": 0,
+     "true_peak_dbtp": -11.483550689085966,
+     "loudness_lufs": -24.69012989545225,
+     "loudness_measure": "brief",
+     "bytes": 47244
+    },
+    {
+     "path": "sfx/coin_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/368203"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 23472,
+     "frames_added": -128,
+     "true_peak_dbtp": -12.57965150081507,
+     "loudness_lufs": -24.885920126720098,
+     "loudness_measure": "brief",
+     "bytes": 8260
+    },
+    {
+     "path": "sfx/coin_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/400113"
+     ],
+     "loop": null,
+     "frames": 24502,
+     "frames_added": 0,
+     "true_peak_dbtp": -13.642041096677007,
+     "loudness_lufs": -24.690175124447194,
+     "loudness_measure": "brief",
+     "bytes": 49048
+    },
+    {
+     "path": "sfx/coin_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/400113"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 24374,
+     "frames_added": -128,
+     "true_peak_dbtp": -14.534807771725815,
+     "loudness_lufs": -24.761605430263593,
+     "loudness_measure": "brief",
+     "bytes": 7871
+    },
+    {
+     "path": "sfx/coin_03.wav",
+     "variant": 3,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/400115"
+     ],
+     "loop": null,
+     "frames": 25320,
+     "frames_added": 0,
+     "true_peak_dbtp": -11.016158976634284,
+     "loudness_lufs": -24.690171423723587,
+     "loudness_measure": "brief",
+     "bytes": 50684
+    },
+    {
+     "path": "sfx/coin_03.ogg",
+     "variant": 3,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/400115"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 26304,
+     "frames_added": 984,
+     "true_peak_dbtp": -11.395388459798909,
+     "loudness_lufs": -24.74219066886035,
+     "loudness_measure": "brief",
+     "bytes": 8340
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/coin.tres"
+   }
+  },
+  {
+   "id": "heart",
+   "category": "magic",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -3.0,
+   "notes": "Warm ascending chime when restoring a heart.",
+   "files": [
+    {
+     "path": "sfx/heart_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "loop": null,
+     "frames": 22170,
+     "frames_added": 0,
+     "true_peak_dbtp": -13.14880004348856,
+     "loudness_lufs": -24.690161851354578,
+     "loudness_measure": "brief",
+     "bytes": 44384
+    },
+    {
+     "path": "sfx/heart_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 22042,
+     "frames_added": -128,
+     "true_peak_dbtp": -13.094560998263198,
+     "loudness_lufs": -24.62002409068751,
+     "loudness_measure": "brief",
+     "bytes": 6577
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ]
+   }
+  },
+  {
+   "id": "hurt",
+   "category": "impact",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": 0.0,
+   "notes": "Dull cardboard knockback thud when taking damage.",
+   "files": [
+    {
+     "path": "sfx/hurt_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "loop": null,
+     "frames": 13815,
+     "frames_added": 0,
+     "true_peak_dbtp": -5.814563024037756,
+     "loudness_lufs": -21.690161343324775,
+     "loudness_measure": "brief",
+     "bytes": 27674
+    },
+    {
+     "path": "sfx/hurt_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 13687,
+     "frames_added": -128,
+     "true_peak_dbtp": -5.799398540662144,
+     "loudness_lufs": -21.619350834173748,
+     "loudness_measure": "brief",
+     "bytes": 5144
+    },
+    {
+     "path": "sfx/hurt_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "loop": null,
+     "frames": 13819,
+     "frames_added": 0,
+     "true_peak_dbtp": -5.824351510364446,
+     "loudness_lufs": -21.690168942469946,
+     "loudness_measure": "brief",
+     "bytes": 27682
+    },
+    {
+     "path": "sfx/hurt_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 13691,
+     "frames_added": -128,
+     "true_peak_dbtp": -5.701928327607611,
+     "loudness_lufs": -21.609645994046172,
+     "loudness_measure": "brief",
+     "bytes": 5090
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/hurt.tres"
+   }
+  },
+  {
+   "id": "dart_fire",
+   "category": "foley",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -3.0,
+   "notes": "Hollow bamboo blowdart puff from a carved tiki totem.",
+   "files": [
+    {
+     "path": "sfx/dart_fire_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "loop": null,
+     "frames": 14931,
+     "frames_added": 0,
+     "true_peak_dbtp": -7.731780408529291,
+     "loudness_lufs": -24.69013377171337,
+     "loudness_measure": "brief",
+     "bytes": 29906
+    },
+    {
+     "path": "sfx/dart_fire_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 14803,
+     "frames_added": -128,
+     "true_peak_dbtp": -7.669514612457125,
+     "loudness_lufs": -24.844628834745432,
+     "loudness_measure": "brief",
+     "bytes": 6368
+    },
+    {
+     "path": "sfx/dart_fire_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "loop": null,
+     "frames": 15265,
+     "frames_added": 0,
+     "true_peak_dbtp": -8.557372991406716,
+     "loudness_lufs": -24.690153596699044,
+     "loudness_measure": "brief",
+     "bytes": 30574
+    },
+    {
+     "path": "sfx/dart_fire_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 15137,
+     "frames_added": -128,
+     "true_peak_dbtp": -8.485175570498885,
+     "loudness_lufs": -25.047999996772372,
+     "loudness_measure": "brief",
+     "bytes": 6342
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/dart_fire.tres"
+   }
+  },
+  {
+   "id": "idol_fanfare",
+   "category": "magic",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -1.0,
+   "notes": "Triumphant warm chime chord uncovering the Golden Paper Sun Idol.",
+   "files": [
+    {
+     "path": "sfx/idol_fanfare_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "loop": null,
+     "frames": 84743,
+     "frames_added": 0,
+     "true_peak_dbtp": -12.371673420720871,
+     "loudness_lufs": -22.6901079619197,
+     "loudness_measure": "brief",
+     "bytes": 169530
+    },
+    {
+     "path": "sfx/idol_fanfare_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 84743,
+     "frames_added": 0,
+     "true_peak_dbtp": -12.397857327021331,
+     "loudness_lufs": -22.651664840010014,
+     "loudness_measure": "brief",
+     "bytes": 13079
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ]
+   }
+  },
+  {
+   "id": "ko_jingle",
+   "category": "retro",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -2.0,
+   "notes": "Playful descending cardboard standee KO jingle.",
+   "files": [
+    {
+     "path": "sfx/ko_jingle_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "loop": null,
+     "frames": 44029,
+     "frames_added": 0,
+     "true_peak_dbtp": -9.223908833110636,
+     "loudness_lufs": -23.690143168581667,
+     "loudness_measure": "brief",
+     "bytes": 88102
+    },
+    {
+     "path": "sfx/ko_jingle_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 43901,
+     "frames_added": -128,
+     "true_peak_dbtp": -9.420911764662533,
+     "loudness_lufs": -23.65631178948898,
+     "loudness_measure": "brief",
+     "bytes": 10328
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ]
+   }
+  },
+  {
+   "id": "amb_jungle",
+   "category": "ambience",
+   "use": "loop",
+   "channels": 2,
+   "trim_db": -12.0,
+   "notes": "Warm jungle canopy diorama ambience with breeze, cicadas, and distant birds.",
+   "files": [
+    {
+     "path": "sfx/amb_jungle_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 2,
+     "recordings": [
+      "fsd50k-dev/268955",
+      "fsd50k-eval/122618"
+     ],
+     "loop": {
+      "start": 0,
+      "end": 672000,
+      "smpl_end": 672000,
+      "note": "the first frame is repeated after the end for Godot"
+     },
+     "frames": 672001,
+     "frames_added": 0,
+     "true_peak_dbtp": -17.267653552084816,
+     "loudness_lufs": -33.69016356351649,
+     "loudness_measure": "integrated",
+     "seam_step": 0.00921630859375,
+     "seam_largest_inner_step": 0.0482177734375,
+     "bytes": 2688116
+    },
+    {
+     "path": "sfx/amb_jungle_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 2,
+     "recordings": [
+      "fsd50k-dev/268955",
+      "fsd50k-eval/122618"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": {
+      "start": 0,
+      "end": 672000,
+      "note": "set the loop in the engine"
+     },
+     "frames": 672000,
+     "frames_added": 0,
+     "true_peak_dbtp": -17.209126826183095,
+     "loudness_lufs": -33.98788162905292,
+     "loudness_measure": "integrated",
+     "seam_step": 0.00857724528759718,
+     "seam_largest_inner_step": 0.04134100861847401,
+     "bytes": 276884
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer",
+     "godot_loop_code"
+    ],
+    "loop": "WAV: the file carries its loop and Godot follows it by default (Loop Mode: Detect from WAV); Ogg and MP3: switch Loop on in the Import dock"
+   },
+   "loop_seconds": 14.0
+  },
+  {
+   "id": "amb_cavern",
+   "category": "ambience",
+   "use": "loop",
+   "channels": 2,
+   "trim_db": -12.0,
+   "notes": "Hollow subterranean cardboard cavern air with echoing water drips.",
+   "files": [
+    {
+     "path": "sfx/amb_cavern_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 2,
+     "recordings": [
+      "fsd50k-dev/249806",
+      "fsd50k-eval/369989"
+     ],
+     "loop": {
+      "start": 0,
+      "end": 672000,
+      "smpl_end": 672000,
+      "note": "the first frame is repeated after the end for Godot"
+     },
+     "frames": 672001,
+     "frames_added": 0,
+     "true_peak_dbtp": -19.209339708800158,
+     "loudness_lufs": -33.690154459167125,
+     "loudness_measure": "integrated",
+     "seam_step": 0.003662109375,
+     "seam_largest_inner_step": 0.091522216796875,
+     "bytes": 2688116
+    },
+    {
+     "path": "sfx/amb_cavern_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 2,
+     "recordings": [
+      "fsd50k-dev/249806",
+      "fsd50k-eval/369989"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": {
+      "start": 0,
+      "end": 672000,
+      "note": "set the loop in the engine"
+     },
+     "frames": 672000,
+     "frames_added": 0,
+     "true_peak_dbtp": -19.157088350852728,
+     "loudness_lufs": -33.84677834166422,
+     "loudness_measure": "integrated",
+     "seam_step": 0.003762895241379738,
+     "seam_largest_inner_step": 0.07835325226187706,
+     "bytes": 265840
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer",
+     "godot_loop_code"
+    ],
+    "loop": "WAV: the file carries its loop and Godot follows it by default (Loop Mode: Detect from WAV); Ogg and MP3: switch Loop on in the Import dock"
+   },
+   "loop_seconds": 14.0
+  },
+  {
+   "id": "amb_rapids",
+   "category": "ambience",
+   "use": "loop",
+   "channels": 2,
+   "trim_db": -12.0,
+   "notes": "Rushing subterranean cavern river and echoing distant waterfall loop.",
+   "files": [
+    {
+     "path": "sfx/amb_rapids_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 2,
+     "recordings": [
+      "fsd50k-dev/411843",
+      "fsd50k-eval/179361"
+     ],
+     "loop": {
+      "start": 0,
+      "end": 672000,
+      "smpl_end": 672000,
+      "note": "the first frame is repeated after the end for Godot"
+     },
+     "frames": 672001,
+     "frames_added": 0,
+     "true_peak_dbtp": -19.579001858081227,
+     "loudness_lufs": -33.69016031339949,
+     "loudness_measure": "integrated",
+     "seam_step": 0.000274658203125,
+     "seam_largest_inner_step": 0.009185791015625,
+     "bytes": 2688116
+    },
+    {
+     "path": "sfx/amb_rapids_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 2,
+     "recordings": [
+      "fsd50k-dev/411843",
+      "fsd50k-eval/179361"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": {
+      "start": 0,
+      "end": 672000,
+      "note": "set the loop in the engine"
+     },
+     "frames": 672000,
+     "frames_added": 0,
+     "true_peak_dbtp": -19.64135239545945,
+     "loudness_lufs": -33.77865499920895,
+     "loudness_measure": "integrated",
+     "seam_step": 0.00020993733778595924,
+     "seam_largest_inner_step": 0.008717503398656845,
+     "bytes": 195305
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer",
+     "godot_loop_code"
+    ],
+    "loop": "WAV: the file carries its loop and Godot follows it by default (Loop Mode: Detect from WAV); Ogg and MP3: switch Loop on in the Import dock"
+   },
+   "loop_seconds": 14.0
+  },
+  {
+   "id": "piranha_jump",
+   "category": "foley",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -3.0,
+   "notes": "Crisp wet splash breach and upward water tail flick as a cardboard piranha leaps out of the flooded catacomb pool.",
+   "files": [
+    {
+     "path": "sfx/piranha_jump_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/420223"
+     ],
+     "loop": null,
+     "frames": 26256,
+     "frames_added": 0,
+     "true_peak_dbtp": -10.825439238588913,
+     "loudness_lufs": -24.69015196741821,
+     "loudness_measure": "brief",
+     "bytes": 52556
+    },
+    {
+     "path": "sfx/piranha_jump_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/420223"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 26128,
+     "frames_added": -128,
+     "true_peak_dbtp": -11.703415909920762,
+     "loudness_lufs": -24.971190752297304,
+     "loudness_measure": "brief",
+     "bytes": 9666
+    },
+    {
+     "path": "sfx/piranha_jump_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/164594"
+     ],
+     "loop": null,
+     "frames": 20670,
+     "frames_added": 0,
+     "true_peak_dbtp": -9.053929395335826,
+     "loudness_lufs": -24.690161675513064,
+     "loudness_measure": "brief",
+     "bytes": 41384
+    },
+    {
+     "path": "sfx/piranha_jump_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/164594"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 20542,
+     "frames_added": -128,
+     "true_peak_dbtp": -9.546306939554835,
+     "loudness_lufs": -24.739591595575213,
+     "loudness_measure": "brief",
+     "bytes": 9414
+    },
+    {
+     "path": "sfx/piranha_jump_03.wav",
+     "variant": 3,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/269003"
+     ],
+     "loop": null,
+     "frames": 21082,
+     "frames_added": 0,
+     "true_peak_dbtp": -7.514374779160877,
+     "loudness_lufs": -24.690167105503267,
+     "loudness_measure": "brief",
+     "bytes": 42208
+    },
+    {
+     "path": "sfx/piranha_jump_03.ogg",
+     "variant": 3,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/269003"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 20954,
+     "frames_added": -128,
+     "true_peak_dbtp": -8.614263042909938,
+     "loudness_lufs": -24.94509662511808,
+     "loudness_measure": "brief",
+     "bytes": 9070
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/piranha_jump.tres"
+   }
+  },
+  {
+   "id": "piranha_bite",
+   "category": "impact",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -2.0,
+   "notes": "Sharp snappy double-clack cardboard teeth chomp near the apex of a piranha leap.",
+   "files": [
+    {
+     "path": "sfx/piranha_bite_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/319812"
+     ],
+     "loop": null,
+     "frames": 11675,
+     "frames_added": 0,
+     "true_peak_dbtp": -2.511485401840913,
+     "loudness_lufs": -23.690167874598814,
+     "loudness_measure": "brief",
+     "bytes": 23394
+    },
+    {
+     "path": "sfx/piranha_bite_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/319812"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 11547,
+     "frames_added": -128,
+     "true_peak_dbtp": -2.462067222849145,
+     "loudness_lufs": -23.780099514822794,
+     "loudness_measure": "brief",
+     "bytes": 6213
+    },
+    {
+     "path": "sfx/piranha_bite_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/319811"
+     ],
+     "loop": null,
+     "frames": 11685,
+     "frames_added": 0,
+     "true_peak_dbtp": -3.039577898933092,
+     "loudness_lufs": -23.690158408413716,
+     "loudness_measure": "brief",
+     "bytes": 23414
+    },
+    {
+     "path": "sfx/piranha_bite_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/319811"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 11557,
+     "frames_added": -128,
+     "true_peak_dbtp": -3.606582608641282,
+     "loudness_lufs": -23.781128403414005,
+     "loudness_measure": "brief",
+     "bytes": 6238
+    },
+    {
+     "path": "sfx/piranha_bite_03.wav",
+     "variant": 3,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/338219"
+     ],
+     "loop": null,
+     "frames": 11904,
+     "frames_added": 0,
+     "true_peak_dbtp": -4.59369690403955,
+     "loudness_lufs": -23.690152622154798,
+     "loudness_measure": "brief",
+     "bytes": 23852
+    },
+    {
+     "path": "sfx/piranha_bite_03.ogg",
+     "variant": 3,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/338219"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 11776,
+     "frames_added": -128,
+     "true_peak_dbtp": -4.6110431481544,
+     "loudness_lufs": -23.689423047816167,
+     "loudness_measure": "brief",
+     "bytes": 6294
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/piranha_bite.tres"
+   }
+  },
+  {
+   "id": "piranha_die",
+   "category": "impact",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -2.0,
+   "notes": "Wet fishy flop and crisp cardboard pop when a jumping piranha is defeated mid-air.",
+   "files": [
+    {
+     "path": "sfx/piranha_die_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/269003"
+     ],
+     "loop": null,
+     "frames": 16903,
+     "frames_added": 0,
+     "true_peak_dbtp": -7.539024749393991,
+     "loudness_lufs": -23.69015249837102,
+     "loudness_measure": "brief",
+     "bytes": 33850
+    },
+    {
+     "path": "sfx/piranha_die_01.ogg",
+     "variant": 1,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/269003"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 17856,
+     "frames_added": 953,
+     "true_peak_dbtp": -7.306593382830844,
+     "loudness_lufs": -23.670580820709834,
+     "loudness_measure": "brief",
+     "bytes": 7431
+    },
+    {
+     "path": "sfx/piranha_die_02.wav",
+     "variant": 2,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/164592"
+     ],
+     "loop": null,
+     "frames": 19063,
+     "frames_added": 0,
+     "true_peak_dbtp": -8.779180943486262,
+     "loudness_lufs": -23.690212482487823,
+     "loudness_measure": "brief",
+     "bytes": 38170
+    },
+    {
+     "path": "sfx/piranha_die_02.ogg",
+     "variant": 2,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/164592"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 18935,
+     "frames_added": -128,
+     "true_peak_dbtp": -8.759976700098571,
+     "loudness_lufs": -23.683865215686172,
+     "loudness_measure": "brief",
+     "bytes": 8001
+    },
+    {
+     "path": "sfx/piranha_die_03.wav",
+     "variant": 3,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/406668"
+     ],
+     "loop": null,
+     "frames": 15052,
+     "frames_added": 0,
+     "true_peak_dbtp": -7.145508852082557,
+     "loudness_lufs": -23.69016146143458,
+     "loudness_measure": "brief",
+     "bytes": 30148
+    },
+    {
+     "path": "sfx/piranha_die_03.ogg",
+     "variant": 3,
+     "format": "ogg",
+     "bits": null,
+     "channels": 1,
+     "recordings": [
+      "fsd50k-dev/406668"
+     ],
+     "time_shift_ms": 0.0,
+     "loop": null,
+     "frames": 16064,
+     "frames_added": 1012,
+     "true_peak_dbtp": -7.268277742010946,
+     "loudness_lufs": -23.650233121516248,
+     "loudness_measure": "brief",
+     "bytes": 6264
+    }
+   ],
+   "engine": {
+    "sources": [
+     "godot_import",
+     "godot_randomizer"
+    ],
+    "randomizer": "sfx/piranha_die.tres"
+   }
+  }
+ ],
+ "flags": [
+  {
+   "kind": "time_shift",
+   "sound": "flashlight_click",
+   "file": "sfx/flashlight_click_02.ogg",
+   "message": "the decoded sound starts -80.7 ms later than the master (codec delay): it lags its trigger by that much"
+  }
+ ],
+ "sources": {
+  "godot_import": "Godot Engine documentation (stable): Importing audio samples",
+  "godot_loop_code": "Godot 4.7.2 source, scene/resources/audio_stream_wav.cpp (loop playback and smpl import)",
+  "godot_randomizer": "Godot Engine class reference (stable): AudioStreamRandomizer"
+ },
+ "recordings": [
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "RutgerMuller",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/103999/",
+   "file": "103999",
+   "sha256": "ad3a86b2ea350d15a074e7331f3bd03c1888bce847d1090df5e979e017225f99",
+   "recording": "Wood_Knocks_2.aif"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "Adam_N",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/164592/",
+   "file": "164592",
+   "sha256": "3a42d4fa8cadd71de0f89bbfad710ee2f87019931dcc1e7fef497e32692f771c",
+   "recording": "Water splash 3.wav"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "Adam_N",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/164594/",
+   "file": "164594",
+   "sha256": "26cb1a093b7d6fb30be5d83c731553555a04e4f46aaed26c61de0d3004449be0",
+   "recording": "Water splash 1.wav"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "missozzy",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/169811/",
+   "file": "169811",
+   "sha256": "cf8da9607ecdd7f2167d1b8a82a87aebf7dbe58c373782d19052cdfc6f63de04",
+   "recording": "Female scream 02"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "Mewsel",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/208032/",
+   "file": "208032",
+   "sha256": "dce00dfbd65024470f2ba9b091512ec2400a44ce029e98c324d4bbc99c5cc828",
+   "recording": "Chihuahuas Fight/Growl"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "wubitog",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/234782/",
+   "file": "234782",
+   "sha256": "eab8a8968ca7baa57aaead405ac13f0d4f70b0add6d28458b2061b0e34e2f75f",
+   "recording": "Steam/hiss"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "MarlonHJ",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/242740/",
+   "file": "242740",
+   "sha256": "300c2997a05a19177645d63b7d0465cc9c1612f428f03084e7f25b749f9b5bb5",
+   "recording": "ENGINE.WAV"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "Reitanna",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/242866/",
+   "file": "242866",
+   "sha256": "1b3ea5f70da341275e5dd604e21553bdfb05ab3f19860ef00cad59622960c60f",
+   "recording": "click.wav"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "audiosmedia",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/243519/",
+   "file": "243519",
+   "sha256": "6b34203453bb9be3b18726bc671a58269f59aa72da571de94f2917bc4f71ffc4",
+   "recording": "water splash"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "spookymodem",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/249806/",
+   "file": "249806",
+   "sha256": "7fe53b108b1305a2667ef4cd4cec0d26179a8deea91cb7c0aa4a8e87ea0f6ea6",
+   "recording": "Dripping Water.wav"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "harryScary",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/268955/",
+   "file": "268955",
+   "sha256": "32dd48652f232efd13508c96493fe665afa8480b5b8f87eff86eab72355c0f55",
+   "recording": "Cicada Insects 8_25_13 10_06 PM 2.wav"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "lwdickens",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/269003/",
+   "file": "269003",
+   "sha256": "92bb74956334e8e54871bc3149fea94323213f3c9aae38ce9514e7ed3d0b73e7",
+   "recording": "water splash 2.wav"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "zmobie",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/319811/",
+   "file": "319811",
+   "sha256": "13ffd8f7466429142809343b775588feee761d3ef19739f35d40cbea77910303",
+   "recording": "Finger snap 2"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "zmobie",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/319812/",
+   "file": "319812",
+   "sha256": "0a367bfcdddd5d9eee26a3f68b8a240c4c539a303995c6d3113d664b0dbd445d",
+   "recording": "Finger snap 1"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "nicktermer",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/320247/",
+   "file": "320247",
+   "sha256": "0443730da35ede0e136ee62375a740a098da5317aa15e9a1efcc2a48c64cf061",
+   "recording": "Scream.wav"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "JohnBuhr",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/326802/",
+   "file": "326802",
+   "sha256": "76508bbdd1237c84d763bfdc30a8df4b64db18b5533f4fa0202e12d4d7a07d21",
+   "recording": "Sword_Clash (52).wav"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "Reitanna",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/332661/",
+   "file": "332661",
+   "sha256": "d733603cc1cf3f12ee9811f4736ee8f6356d193f762a071846ae5d7e9f55fa84",
+   "recording": "big thud.wav"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "cabled_mess",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/338219/",
+   "file": "338219",
+   "sha256": "12eef97071ac75d5b52ca4e41d28a27e39c50d070aa34ad97eacc0a421ac67eb",
+   "recording": "Camera shutter analogue film SLR 1/4 02"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "cabled_mess",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/338220/",
+   "file": "338220",
+   "sha256": "54507dd949600044d3495bdb6951c369c415e08728ab9580c80a28ba8caa0ccd",
+   "recording": "Camera shutter analogue film SLR 1/4 01"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "Reitanna",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/343954/",
+   "file": "343954",
+   "sha256": "e45e51c6b5eb9eefaa6a6ffa71964ebb392f58aee2f8dcc6552de5acde7885a3",
+   "recording": "SCREAMAH.wav"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "Artmasterrich",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/345450/",
+   "file": "345450",
+   "sha256": "77099db33db12fa1cb806cd78d1ee17c49473f915c15d71fff2bc2de4c7c8910",
+   "recording": "Male_Death_03"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "newagesoup",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/348244/",
+   "file": "348244",
+   "sha256": "f8eda6966b24ff1ccdc595506c14b78514a0711e823fcfe2ac0aa4359db8247a",
+   "recording": "PUNCH-BOXING-01.wav"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "Adam_N",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/349264/",
+   "file": "349264",
+   "sha256": "9675bc16c405d772bcbaea05703c2a61af07c451376f3126098b40a22f93677f",
+   "recording": "Clatter wood_03.wav"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "Adam_N",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/349265/",
+   "file": "349265",
+   "sha256": "2b750c1af88d8df5db3688821f9cd579f89059b9e03c06c1bcfed80f716c26b3",
+   "recording": "Clatter wood_02.wav"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "Bini_trns",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/354097/",
+   "file": "354097",
+   "sha256": "d5bca1feaa5ff96c6a34ddc5c59c5b8dfff98bfbef1f8fb1bfa5e259413881bc",
+   "recording": "rip of a rotten bough, close up, H6.wav"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "Bini_trns",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/354102/",
+   "file": "354102",
+   "sha256": "9f4fdbfad75f3ed4c004e06aca68c46e43dadfb913fb1bbad2694d1f16e0fda0",
+   "recording": "single small branch snapping, close up, high frequency, H6.wav"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "gprosser",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/360942/",
+   "file": "360942",
+   "sha256": "95e07b9fbeb453444abf2e8427ea22ab78632dce6e63c12fab1c42e5722fd7c9",
+   "recording": "splat.ogg"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "gprosser",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/361030/",
+   "file": "361030",
+   "sha256": "12f4990ae469812f18c980599e7dd9e87f332062121c6f89de9cdd53e7b79f28",
+   "recording": "splat2.ogg"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "kermite607",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/368203/",
+   "file": "368203",
+   "sha256": "5190be25f6ce5a5d9c4947878737f5c0435b8b542deeb425c043e3a6228125b1",
+   "recording": "Coin Dropped"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "newagesoup",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/369122/",
+   "file": "369122",
+   "sha256": "61b4a22347ce32fb8be62b588e28b1bafdc9830fe2fe220f05e1e4385a868a5a",
+   "recording": "VSH-40-pop-concrete wall-short.wav"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "Glitchedtones",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/372535/",
+   "file": "372535",
+   "sha256": "818d2c2d2ef2c57e9640547577bfc0dbf46e499b18031cb0279c6a6c102240f5",
+   "recording": "Dog Shih Tzu Growling 04.wav"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "13GPanska_Jirova_Tereza",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/378278/",
+   "file": "378278",
+   "sha256": "6ca0ba18e8bf93487409b31cfbf516ed2c8d505df5f8c71ebeadb489351aff27",
+   "recording": "8. Paper.WAV"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "bbrocer",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/382660/",
+   "file": "382660",
+   "sha256": "a7db5c9c9103928e45820d6faf6bd7fc1a9cfad05f697d09852effc553966221",
+   "recording": "Chomp on Chip.wav"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "shnur_",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/400113/",
+   "file": "400113",
+   "sha256": "304d454ce117ecb803e5fe0b554e8d43ea5e5eb310f7f06a1102b41dbc3a968e",
+   "recording": "Natural Metal Coin Sound 3.wav"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "shnur_",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/400115/",
+   "file": "400115",
+   "sha256": "3825621c473de3ed66169cdd1a2d10f013c4a4a937ba49a9f5a328da6225256a",
+   "recording": "Natural Metal Coin Sound 1.wav"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "tberger2168",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/405320/",
+   "file": "405320",
+   "sha256": "4aecae2bad8f41c0d95e925c6e6d4dc89b565fba23d1bf25fe1f272165486dbe",
+   "recording": "Paper Crumble.wav"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "tlcolbe",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/406668/",
+   "file": "406668",
+   "sha256": "ef4b7dc0cabcb9f19b38b22b995694efc25bcf739b792d6484914c206ec0a066",
+   "recording": "Head dunk into bathtub_medium water splash.wav"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "SamuelGremaud",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/411843/",
+   "file": "411843",
+   "sha256": "993ba667159e10246222aacb1b722d362d16b67f25e2983f4d82d4ee034eb71c",
+   "recording": "RIVER (ENGLAND)"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "michorvath",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/414763/",
+   "file": "414763",
+   "sha256": "833ab5968fe3b80339e2579430202e6fbfe510737d7376204e36efc60ba05673",
+   "recording": "Click"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "14FPanska_Nemec_Petr",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/420223/",
+   "file": "420223",
+   "sha256": "fbb8cc4439328fb791a870006851bf6f536fa9a280380ee520f7262fde5f0b5d",
+   "recording": "37 - 16 Water splash.WAV"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "RutgerMuller",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/50896/",
+   "file": "50896",
+   "sha256": "12e2174c60d5738a587c279772291ef9dcd5c278bca767114b53b6e12c543519",
+   "recording": "Car Ignition Key - Engine Starting Running 3.wav"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "qubodup",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/71274/",
+   "file": "71274",
+   "sha256": "264be58e04aacd6baa996dfc8e052236d19d2999300678cf7e6c955b2e373e32",
+   "recording": "Dull Decompression Punch Impact Explodes 96kHz"
+  },
+  {
+   "library": "fsd50k-dev",
+   "title": "FSD50K development set, CC0 recordings",
+   "author": "fotoshop",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/90801/",
+   "file": "90801",
+   "sha256": "ed65d4743891613a453c0920256eb98d010224226f35577c010739aa969955d0",
+   "recording": "Ripping Paper.wav"
+  },
+  {
+   "library": "fsd50k-eval",
+   "title": "FSD50K evaluation set, CC0 recordings",
+   "author": "lmbubec",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/118799/",
+   "file": "118799",
+   "sha256": "aefa64acaf5a6db94506ea606be1ce219f0ffb0139c75da3a7c3e2c60d16b40f",
+   "recording": "8_Knife_Slash_H.wav"
+  },
+  {
+   "library": "fsd50k-eval",
+   "title": "FSD50K evaluation set, CC0 recordings",
+   "author": "urupin",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/122618/",
+   "file": "122618",
+   "sha256": "ab8ceb5c154d5124df6cd8841becf9e9e906cbc4dcc920d828c877398782d93b",
+   "recording": "Chaffinch (ziablik)"
+  },
+  {
+   "library": "fsd50k-eval",
+   "title": "FSD50K evaluation set, CC0 recordings",
+   "author": "lucaslara",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/154465/",
+   "file": "154465",
+   "sha256": "4e6f768ff43bab0511e67d78470fa8246382b3e0eebcbfaa101153d42f97e5d1",
+   "recording": "Hammering on Wood_1-2.aif"
+  },
+  {
+   "library": "fsd50k-eval",
+   "title": "FSD50K evaluation set, CC0 recordings",
+   "author": "ABouch",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/174936/",
+   "file": "174936",
+   "sha256": "34f74ea5feb40613f89bff36e2fe248dc6225c8b406898647ca2f95c49965879",
+   "recording": "running on gravel.wav"
+  },
+  {
+   "library": "fsd50k-eval",
+   "title": "FSD50K evaluation set, CC0 recordings",
+   "author": "lolamadeus",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/179361/",
+   "file": "179361",
+   "sha256": "2ac0210c2222390daefadeb7ec3b542c14f17c22445877bdbd95ef9e2a872867",
+   "recording": "Small Falling Water Onto Stones.wav"
+  },
+  {
+   "library": "fsd50k-eval",
+   "title": "FSD50K evaluation set, CC0 recordings",
+   "author": "insanity54",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/203594/",
+   "file": "203594",
+   "sha256": "eac8df5bdd066dbb43c79e5628299a21b180c8e2bfcdac256414c9424b10f3c0",
+   "recording": "man scream.ogg"
+  },
+  {
+   "library": "fsd50k-eval",
+   "title": "FSD50K evaluation set, CC0 recordings",
+   "author": "PorkMuncher",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/263595/",
+   "file": "263595",
+   "sha256": "55530e99420b6f0911da36f812bbfecc19d8cedf8e86110ebbb19b4acdb3570f",
+   "recording": "swoosh.wav"
+  },
+  {
+   "library": "fsd50k-eval",
+   "title": "FSD50K evaluation set, CC0 recordings",
+   "author": "XxChr0nosxX",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/268226/",
+   "file": "268226",
+   "sha256": "3033ece79ec2787abab93bd5ad7beb94eeab591b48878eb12f5fc0936d13c6b7",
+   "recording": "Woosh 2.mp3"
+  },
+  {
+   "library": "fsd50k-eval",
+   "title": "FSD50K evaluation set, CC0 recordings",
+   "author": "XxChr0nosxX",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/268227/",
+   "file": "268227",
+   "sha256": "43186b14adf3c049f87a5453b91d09eb032e5d0cbb42a9f6bc7488cc665a7dab",
+   "recording": "Swing.mp3"
+  },
+  {
+   "library": "fsd50k-eval",
+   "title": "FSD50K evaluation set, CC0 recordings",
+   "author": "toefur",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/288941/",
+   "file": "288941",
+   "sha256": "b9825b004743ff6b52da5c91c105bf3f567b358e9ec6259a8411ee2429ea4011",
+   "recording": "rat-squeak.wav"
+  },
+  {
+   "library": "fsd50k-eval",
+   "title": "FSD50K evaluation set, CC0 recordings",
+   "author": "casemundy",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/330523/",
+   "file": "330523",
+   "sha256": "6e53b375468986d52e84a73332b085d6afad92417197b864f1466a00069deeac",
+   "recording": "Ball dropping on bench.wav"
+  },
+  {
+   "library": "fsd50k-eval",
+   "title": "FSD50K evaluation set, CC0 recordings",
+   "author": "edsward",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/343098/",
+   "file": "343098",
+   "sha256": "896183dfabd904845a56e94194f04b9b1807a24e92447247a937de8d6caef97f",
+   "recording": "tear paper.wav"
+  },
+  {
+   "library": "fsd50k-eval",
+   "title": "FSD50K evaluation set, CC0 recordings",
+   "author": "Mrguff",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/369710/",
+   "file": "369710",
+   "sha256": "1cff3600d12f7be795b196e9a325edb2ff9b7a385c2318e92076ec33d977ca93",
+   "recording": "Wood Knock"
+  },
+  {
+   "library": "fsd50k-eval",
+   "title": "FSD50K evaluation set, CC0 recordings",
+   "author": "northern87",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/369989/",
+   "file": "369989",
+   "sha256": "38842a953de73ffe4521d74e4320fdee60c122c5b55781bca9900d0268945461",
+   "recording": "Water drops_northern87"
+  },
+  {
+   "library": "fsd50k-eval",
+   "title": "FSD50K evaluation set, CC0 recordings",
+   "author": "saturdaysoundguy",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/394178/",
+   "file": "394178",
+   "sha256": "03a2b8e2e2482bdca08f787b854b22b4ce3826b0dee3870f33b55c121da0e835",
+   "recording": "Longbow Release 1.wav"
+  },
+  {
+   "library": "fsd50k-eval",
+   "title": "FSD50K evaluation set, CC0 recordings",
+   "author": "saturdaysoundguy",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/394185/",
+   "file": "394185",
+   "sha256": "daf7de4701599315d5d74bddc02002701f6a7391358d75a26c4a93f0e4dd6d0b",
+   "recording": "Arrow  Loose.wav"
+  },
+  {
+   "library": "fsd50k-eval",
+   "title": "FSD50K evaluation set, CC0 recordings",
+   "author": "Wakerone",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/398486/",
+   "file": "398486",
+   "sha256": "0c901c4aa5e5c9dd0fde5951fb8e7524673cf8a427e10309f9c696e22c62d043",
+   "recording": "Wasp Wings 1"
+  },
+  {
+   "library": "fsd50k-eval",
+   "title": "FSD50K evaluation set, CC0 recordings",
+   "author": "Wakerone",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/398487/",
+   "file": "398487",
+   "sha256": "8cd0b0fb32f524e73f0f925f8b7cfd63c20d4e85f006cf4d8c24600743956847",
+   "recording": "Wasp Wings 2"
+  },
+  {
+   "library": "fsd50k-eval",
+   "title": "FSD50K evaluation set, CC0 recordings",
+   "author": "LamaMakesMusic",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/403645/",
+   "file": "403645",
+   "sha256": "ed767701352fad0c3a16b185e1939851724501afaf69a76f9cdee582a45b02ef",
+   "recording": "Wood_Bones_Break_Quick_Dry - 01.wav"
+  },
+  {
+   "library": "fsd50k-eval",
+   "title": "FSD50K evaluation set, CC0 recordings",
+   "author": "efsdcnveoi",
+   "licence": "CC0-1.0",
+   "conditions": [],
+   "page": "https://freesound.org/s/427684/",
+   "file": "427684",
+   "sha256": "3b4fea8d827ef7ea19989836da9ce59398c2d4f9e56cd787d172834a5a251bda",
+   "recording": "03-Pasos Zapato.wav"
+  }
+ ],
+ "recordings_note": "These sounds layer the recordings listed, each CC0, public domain or the user's own: no credit is required. They are listed for the record.",
+ "res_path": "res://sfx"
+}

@@ -343,6 +343,9 @@ func _build_fallback_clips() -> void:
 	_add_fallback("piranha_jump", _make_noise_sweep(0.32, 0.38, 420.0, 1450.0))
 	_add_fallback("piranha_bite", _make_click(0.09, 1750.0))
 	_add_fallback("piranha_die", _make_sweep(0.24, 340.0, 95.0, 0.36, 0.38))
+	_add_fallback("boulder_rumble", _make_noise_sweep(0.85, 0.34, 95.0, 58.0))
+	_add_fallback("boulder_crash", _make_noise_tap(0.45, 0.55, 0.42))
+	_add_fallback("temple_quake", _make_noise_sweep(0.95, 0.38, 78.0, 52.0))
 
 
 func _to_wav(samples: PackedFloat32Array) -> AudioStreamWAV:

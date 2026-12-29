@@ -94,7 +94,8 @@ func _setup_hud_and_rooms() -> void:
 		SfxManager.duck_music(-14.0, 2.2)
 		hud.show_game_over()
 	)
-	player.idol_collected.connect(func():
+	player.idol_collected.connect(_on_idol_collected)
+	player.world_escaped.connect(func():
 		SfxManager.duck_music(-14.0, 2.2)
 		hud.show_victory(player.coins)
 	)
@@ -158,6 +159,27 @@ func _input(event: InputEvent) -> void:
 	elif event is InputEventJoypadButton and event.pressed and event.button_index == JOY_BUTTON_START:
 		if hud != null and hud._overlay_panel != null and hud._overlay_panel.visible:
 			restart_game()
+
+
+func _on_idol_collected() -> void:
+	SfxManager.play_sound("temple_quake", 0.04, -1.5)
+	if camera_rig != null:
+		camera_rig.add_shake(0.32, 1.15)
+	if hud != null:
+		hud.show_toast("THE TEMPLE IS COLLAPSING — OUTRUN THE BOULDER!", 3.6)
+	if room_manager != null and is_instance_valid(room_manager.current_room):
+		if room_manager.current_room.has_method("trigger_idol_escape"):
+			room_manager.current_room.call("trigger_idol_escape")
+	if DisplayServer.get_name() == "headless":
+		if room_manager != null:
+			room_manager.load_room_immediate("room_07", "left", false, true)
+		return
+	if player != null:
+		player.controls_enabled = false
+	get_tree().create_timer(1.05).timeout.connect(func():
+		if is_instance_valid(room_manager) and is_instance_valid(player) and not player.is_dead:
+			room_manager.transition_to("room_07", "left")
+	)
 
 
 func debug_jump_to_room(room_id: String) -> void:

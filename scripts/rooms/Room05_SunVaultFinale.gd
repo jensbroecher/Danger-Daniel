@@ -7,6 +7,9 @@ extends RoomBase
 ## - A 3-tier stepped Mayan Sun Pyramid crowned by the Golden Paper Sun Idol!
 
 
+var _altar_spot: SpotLight3D
+
+
 func _init() -> void:
 	room_id = "room_06"
 	stage_title = "STAGE 1-11: THE SUN SANCTUM"
@@ -122,18 +125,48 @@ func build_room() -> void:
 	add_child(CardboardBuilder.make_diorama_sprite("res://assets/sprites/diorama_face_temple.png", Vector3(21.4, 5.4, -2.6), 0.0125, 0.16, false))
 
 	# Radiant golden skylight spotlight beaming straight onto the Golden Paper Sun Idol!
-	var altar_spot := SpotLight3D.new()
-	altar_spot.light_color = Color(1.0, 0.90, 0.56)
-	altar_spot.light_energy = 9.5
-	altar_spot.spot_range = 15.0
-	altar_spot.spot_angle = 28.0
-	altar_spot.shadow_enabled = true
-	altar_spot.position = Vector3(21.4, 11.5, 1.4)
-	altar_spot.rotation_degrees = Vector3(-82.0, 0.0, 0.0)
-	add_child(altar_spot)
+	_altar_spot = SpotLight3D.new()
+	_altar_spot.light_color = Color(1.0, 0.90, 0.56)
+	_altar_spot.light_energy = 9.5
+	_altar_spot.spot_range = 15.0
+	_altar_spot.spot_angle = 28.0
+	_altar_spot.shadow_enabled = true
+	_altar_spot.position = Vector3(21.4, 11.5, 1.4)
+	_altar_spot.rotation_degrees = Vector3(-82.0, 0.0, 0.0)
+	add_child(_altar_spot)
 
 	spawn_idol(Vector3(21.4, 5.15, 0.0))
 	spawn_coin(Vector3(19.9, 4.85, 0.0), "r6_c_top_l")
 	spawn_coin(Vector3(22.8, 4.85, 0.0), "r6_c_top_r")
 
 	add_cave_proscenium_frame(-22.2, 23.6, 0.78, 9.6)
+
+
+func trigger_idol_escape() -> void:
+	## Dramatic temple collapse reaction when Daniel lifts the Golden Sun Idol!
+	if is_instance_valid(_altar_spot):
+		var ltw := create_tween()
+		ltw.tween_property(_altar_spot, "light_color", Color(1.0, 0.42, 0.18), 0.18)
+		ltw.tween_property(_altar_spot, "light_energy", 14.0, 0.16)
+		ltw.tween_property(_altar_spot, "light_energy", 4.5, 0.14)
+		ltw.tween_property(_altar_spot, "light_energy", 12.5, 0.18)
+
+	# Shower falling cardboard rubble chunks from the Sun Sanctum ceiling!
+	for i in range(10):
+		var chunk := MeshInstance3D.new()
+		var q := QuadMesh.new()
+		q.size = Vector2(randf_range(0.32, 0.58), randf_range(0.28, 0.50))
+		chunk.mesh = q
+		chunk.material_override = CardboardMaterials.get_solid_paper_mat(
+			Color(0.58, 0.46, 0.34) if i % 2 == 0 else Color(0.76, 0.62, 0.44),
+			0.92
+		)
+		chunk.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		add_child(chunk)
+		var start_p := Vector3(randf_range(16.0, 23.5), randf_range(9.2, 11.2), randf_range(-0.6, 0.9))
+		chunk.position = start_p
+		var tw := chunk.create_tween()
+		tw.set_parallel(true)
+		tw.tween_property(chunk, "position:y", 3.4, randf_range(0.55, 0.95)).set_delay(float(i) * 0.05).set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_IN)
+		tw.tween_property(chunk, "rotation_degrees:z", randf_range(-240.0, 240.0), 0.85).set_delay(float(i) * 0.05)
+		tw.chain().tween_callback(chunk.queue_free)

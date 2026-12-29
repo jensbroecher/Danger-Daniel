@@ -656,7 +656,7 @@ func _run_all() -> void:
 	# 25. All-12-Rooms Coin Clearance Audit (0 coins overlapping any wall or platform!)
 	GameState.reset()
 	var overlapping_coins: Array[String] = []
-	var all_rooms := ["room_00", "room_01", "room_02", "room_02b", "room_02c", "room_03", "room_03b", "room_03c", "room_04", "room_04b", "room_05", "room_06"]
+	var all_rooms := ["room_00", "room_01", "room_02", "room_02b", "room_02c", "room_03", "room_03b", "room_03c", "room_04", "room_04b", "room_05", "room_06", "room_07"]
 	var check_shape := SphereShape3D.new()
 	check_shape.radius = 0.36
 	for rid in all_rooms:
@@ -677,7 +677,7 @@ func _run_all() -> void:
 			qp.transform = Transform3D(Basis.IDENTITY, pk.global_position)
 			if not space.intersect_shape(qp, 1).is_empty():
 				overlapping_coins.append("%s:%s@%s" % [rid, pk.persist_key, str(pk.global_position)])
-	_assert(overlapping_coins.is_empty(), "All 12 rooms have 0 pickups overlapping walls/platforms (hits=%s)" % str(overlapping_coins))
+	_assert(overlapping_coins.is_empty(), "All 13 rooms have 0 pickups overlapping walls/platforms (hits=%s)" % str(overlapping_coins))
 
 	# 26. Confirm 0 immersion-breaking wooden signposts remain across all 12 rooms
 	var signpost_count := 0
@@ -689,7 +689,7 @@ func _run_all() -> void:
 			if n.has_meta("prompt_template") and not (n.get_parent() is GearSwitch):
 				signpost_count += 1
 		thought_zone_count += rm.current_room.find_children("*", "ThoughtZone", true, false).size()
-	_assert(signpost_count == 0 and thought_zone_count >= 11, "All 12 rooms use %d ThoughtZones and 0 wooden signposts" % thought_zone_count)
+	_assert(signpost_count == 0 and thought_zone_count >= 12, "All 13 rooms use %d ThoughtZones and 0 wooden signposts" % thought_zone_count)
 
 	# 27. Audit all 12 rooms: 0 background spinning gears, 0 decorative diorama_arch temple doors, 0 portal destination labels, shader depth on every portal
 	var bg_gear_hits: Array[String] = []
@@ -813,6 +813,7 @@ func _run_all() -> void:
 		"room_04b": "catacombs",
 		"room_05": "catacombs",
 		"room_06": "catacombs",
+		"room_07": "canopy_rush",
 	}
 	var bgm_mismatches: Array[String] = []
 	for rid in room_bgm_expected:
@@ -985,6 +986,72 @@ func _run_all() -> void:
 		ov_wrap_ok and ov_size_ok,
 		"CardboardHud popups wrap cleanly inside expanded borders (wrap=%s, ov_size=%s, toast_w=%.0f)" % [str(ov_wrap_ok), str(hud._overlay_panel.size), hud._toast_panel.size.x]
 	)
+
+	# 36. World 1 Rolling Boulder Escape (room_06 Idol -> room_07 Temple Escape -> Boulder chase, hazard reset & Archway crash victory)
+	var missing_bsfx: Array[String] = []
+	for sid in ["boulder_rumble", "boulder_crash", "temple_quake"]:
+		if SfxManager.instance == null or not SfxManager.instance._streams.has(sid):
+			missing_bsfx.append(sid)
+	_assert(missing_bsfx.is_empty(), "Temple Escape boulder SFX loaded in SfxManager (missing=%s)" % str(missing_bsfx))
+
+	GameState.reset()
+	player.reset_stats()
+	rm.load_room_immediate("room_06", "left", false, true)
+	await _wait_physics(4)
+	player.collect_idol()
+	await _wait_physics(4)
+	_assert(
+		player.has_idol and rm.current_room != null and rm.current_room.room_id == "room_07",
+		"Collecting Golden Sun Idol in room_06 launches STAGE 1-12: TEMPLE ESCAPE (room_07)"
+	)
+
+	var r7_boulder := rm.current_room.get_node_or_null("RollingBoulder") as RollingBoulder
+	var r7_bridge := rm.current_room.get_node_or_null("EscapeCollapsingBridge") as CollapsingBridge
+	var r7_jeep := rm.current_room.get_node_or_null("EscapeJeep") as Node3D
+	var r7_vista := rm.current_room.get_node_or_null("HorizonVista") as Node3D
+	var b_front := r7_boulder._standee.get_node_or_null("Front") as Sprite3D if (r7_boulder != null and r7_boulder._standee != null) else null
+	var b_tex_ok := b_front != null and b_front.texture != null and b_front.texture.resource_path.ends_with("hazard_rolling_boulder.png")
+	_assert(
+		r7_boulder != null and b_tex_ok and r7_bridge != null and r7_jeep != null and r7_vista != null,
+		"Room 7 (Temple Escape) builds RollingBoulder with sprite, CollapsingBridge, EscapeJeep, and sunlit HorizonVista"
+	)
+
+	if r7_boulder != null:
+		# Start drop and verify boulder drops & rolls rightward while spinning
+		player.controls_enabled = true
+		r7_boulder.start_drop_immediately()
+		await _wait_physics(42)
+		var rolled_ok := r7_boulder.state == RollingBoulder.State.ROLLING and r7_boulder.position.x > r7_boulder.start_pos.x + 1.5 and r7_boulder._spin_pivot.rotation.z < -0.2
+		_assert(
+			rolled_ok,
+			"RollingBoulder drops onto temple floor and rolls rightward spinning (state=%d, x=%.2f, rot=%.2f)" % [r7_boulder.state, r7_boulder.position.x, r7_boulder._spin_pivot.rotation.z]
+		)
+
+		# Verify hazard reset resets boulder cleanly to WAITING at start_pos
+		player.hp = 5
+		player._invuln_timer = 0.0
+		player.is_hazard_resetting = false
+		player.take_hazard_damage(1, true)
+		await create_timer(0.85).timeout
+		await _wait_physics(3)
+		_assert(
+			r7_boulder.state == RollingBoulder.State.WAITING and absf(r7_boulder.position.x - r7_boulder.start_pos.x) < 0.05,
+			"Hazard respawn in room_07 resets RollingBoulder cleanly to start_pos"
+		)
+
+		# Verify reaching sunlit EscapeVictoryZone crashes boulder into exit archway and shows Victory!
+		var escaped_hit := [false]
+		player.world_escaped.connect(func(): escaped_hit[0] = true)
+		r7_boulder.position = Vector3(31.2, -5.0, 0.0)
+		r7_boulder.state = RollingBoulder.State.ROLLING
+		player.global_position = Vector3(38.4, -7.2, 0.0)
+		player.velocity = Vector3.ZERO
+		await _wait_physics(24)
+		_assert(
+			escaped_hit[0] and r7_boulder.state == RollingBoulder.State.CRASHED and hud._overlay_panel.visible and hud._last_overlay_mode == "victory",
+			"Clearing Temple Exit Archway crashes RollingBoulder into archway and triggers World 1 Victory (state=%d, escaped=%s)" % [r7_boulder.state, str(escaped_hit[0])]
+		)
+		hud.hide_overlay()
 
 	print("--------------------------------------------------")
 	if _failures == 0:

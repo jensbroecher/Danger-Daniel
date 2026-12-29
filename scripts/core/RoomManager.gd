@@ -29,6 +29,7 @@ const ROOM_REGISTRY := {
 	"room_04b": "res://scripts/rooms/Room04b_FloodedCatacombs.gd",
 	"room_05": "res://scripts/rooms/Room04_SunkenCatacombs.gd",
 	"room_06": "res://scripts/rooms/Room05_SunVaultFinale.gd",
+	"room_07": "res://scripts/rooms/Room06_TempleEscape.gd",
 }
 
 
@@ -81,7 +82,7 @@ func load_room_immediate(room_id: String, spawn_id: String = "default", animate_
 	SfxManager.set_ambience(amb)
 
 	var bgm_id := "jungle"
-	if room_id == "room_02c":
+	if room_id in ["room_02c", "room_07"]:
 		bgm_id = "canopy_rush"
 	elif room_id in ["room_03", "room_03b"]:
 		bgm_id = "caverns"

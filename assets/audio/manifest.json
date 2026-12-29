@@ -4717,6 +4717,63 @@
     ],
     "randomizer": "sfx/piranha_die.tres"
    }
+  },
+  {
+   "id": "boulder_rumble",
+   "category": "foley",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": 0.0,
+   "notes": "Deep rolling stone-and-cardboard rumble for Temple Escape boulder.",
+   "files": [
+    {
+     "path": "sfx/boulder_rumble_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "loop": null,
+     "frames": 24255
+    }
+   ]
+  },
+  {
+   "id": "boulder_crash",
+   "category": "foley",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": 0.0,
+   "notes": "Massive cardboard boulder slam into temple exit archway.",
+   "files": [
+    {
+     "path": "sfx/boulder_crash_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "loop": null,
+     "frames": 27562
+    }
+   ]
+  },
+  {
+   "id": "temple_quake",
+   "category": "foley",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": 0.0,
+   "notes": "Ancient Sun Sanctum stone quake triggered when lifting the Golden Idol.",
+   "files": [
+    {
+     "path": "sfx/temple_quake_01.wav",
+     "variant": 1,
+     "format": "wav",
+     "bits": 16,
+     "channels": 1,
+     "loop": null,
+     "frames": 33075
+    }
+   ]
   }
  ],
  "flags": [

@@ -344,7 +344,7 @@ void fragment() {
 
 
 func _build_debug_menu() -> void:
-	_debug_panel = _make_plaque(Vector2(576.0, 544.0))
+	_debug_panel = _make_plaque(Vector2(576.0, 600.0))
 	_debug_panel.name = "DebugRoomMenu"
 	_debug_panel.anchor_left = 0.5
 	_debug_panel.anchor_right = 0.5
@@ -352,8 +352,8 @@ func _build_debug_menu() -> void:
 	_debug_panel.anchor_bottom = 0.5
 	_debug_panel.offset_left = -288.0
 	_debug_panel.offset_right = 288.0
-	_debug_panel.offset_top = -272.0
-	_debug_panel.offset_bottom = 272.0
+	_debug_panel.offset_top = -300.0
+	_debug_panel.offset_bottom = 300.0
 	_debug_panel.visible = false
 	add_child(_debug_panel)
 
@@ -394,6 +394,7 @@ func _build_debug_menu() -> void:
 		["room_04b", "1-9  Flooded Catacombs"],
 		["room_05", "1-10 Sunken Catacombs"],
 		["room_06", "1-11 The Sun Sanctum"],
+		["room_07", "1-12 Temple Escape"],
 	]
 	for entry in rooms:
 		var rid := str(entry[0])
@@ -691,7 +692,7 @@ func refresh_input_prompts() -> void:
 		_flashlight_label.text = InputPrompts.format_hint("{FLASHLIGHT_SHORT}")
 	if _overlay_panel != null and _overlay_panel.visible:
 		if _last_overlay_mode == "victory":
-			_overlay_sub.text = InputPrompts.format_hint("Golden Sun Idol Uncovered!  •  Coins: %d\nPress {RESTART} to Replay") % _last_overlay_coins
+			_overlay_sub.text = InputPrompts.format_hint("Escaped the Sun Temple with the Golden Idol!  •  Coins: %d\nPress {RESTART} to Replay") % _last_overlay_coins
 		elif _last_overlay_mode == "gameover":
 			_overlay_sub.text = InputPrompts.format_hint("Press {RESTART} to Retry the Expedition")
 	if not is_title_active:
@@ -889,8 +890,8 @@ func show_toast(msg: String, duration: float = 2.6) -> void:
 func show_victory(coins: int) -> void:
 	_last_overlay_mode = "victory"
 	_last_overlay_coins = coins
-	_overlay_title.text = "EXPEDITION COMPLETE!"
-	_overlay_sub.text = InputPrompts.format_hint("Golden Sun Idol Uncovered!  •  Coins: %d\nPress {RESTART} to Replay") % coins
+	_overlay_title.text = "WORLD 1 COMPLETE!"
+	_overlay_sub.text = InputPrompts.format_hint("Escaped the Sun Temple with the Golden Idol!  •  Coins: %d\nPress {RESTART} to Replay") % coins
 	_pop_overlay()
 
 

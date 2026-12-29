@@ -11,6 +11,7 @@ signal flashlight_changed(is_on: bool)
 signal empty_quiver_triggered()
 signal player_died()
 signal idol_collected()
+signal world_escaped()
 
 const MOVE_SPEED := 7.4
 const CRAWL_SPEED := 3.4
@@ -1174,6 +1175,10 @@ func collect_idol() -> void:
 	has_idol = true
 	SfxManager.play_sound("idol_fanfare", 0.0, -2.0)
 	idol_collected.emit()
+
+
+func complete_world_escape() -> void:
+	world_escaped.emit()
 
 
 func toggle_flashlight() -> void:

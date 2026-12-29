@@ -2527,6 +2527,91 @@ def draw_title_hero_daniel():
     finish_sprite(img, (460, 560), border_px=18, edge_px=6, seed=1080, marker_strength=0.68).save(UI_DIR / "title_hero_daniel.png")
 
 
+def draw_rolling_boulder() -> Image.Image:
+    """Giant corrugated-cardboard carved Aztec Sun Boulder for STAGE 1-12 Temple Escape."""
+    img = Image.new("RGBA", (1024, 1024), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    cx, cy = 512, 512
+    r_outer = 432
+
+    # Slightly faceted hand-cut stone-cardboard outer silhouette (20-sided irregular wheel)
+    rng = random.Random(1201)
+    pts = []
+    for i in range(20):
+        ang = (i / 20.0) * math.tau
+        rad = r_outer + rng.uniform(-14, 12)
+        pts.append((cx + math.cos(ang) * rad, cy + math.sin(ang) * rad))
+    d.polygon(pts, fill=(138, 114, 86, 255), outline=INK, width=14)
+
+    # Inner recessed carved stone face
+    d.ellipse((cx - 386, cy - 386, cx + 386, cy + 386), fill=(166, 138, 102, 255), outline=INK, width=10)
+    # Warm sunlit top-left rim bevel & deep lower-right shadow crescent
+    d.arc((cx - 368, cy - 368, cx + 368, cy + 368), start=190, end=315, fill=(214, 186, 142, 255), width=22)
+    d.arc((cx - 368, cy - 368, cx + 368, cy + 368), start=15, end=135, fill=(104, 82, 58, 255), width=24)
+
+    # 8 chunky radial sun-gear spokes (makes rolling spin super legible!)
+    for i in range(8):
+        ang = (i / 8.0) * math.tau
+        a0 = ang - 0.16
+        a1 = ang + 0.16
+        r0, r1 = 225, 368
+        spoke = [
+            (cx + math.cos(a0) * r0, cy + math.sin(a0) * r0),
+            (cx + math.cos(a0 * 0.995 + ang * 0.005) * r1, cy + math.sin(a0 * 0.995 + ang * 0.005) * r1),
+            (cx + math.cos(a1 * 0.995 + ang * 0.005) * r1, cy + math.sin(a1 * 0.995 + ang * 0.005) * r1),
+            (cx + math.cos(a1) * r0, cy + math.sin(a1) * r0),
+        ]
+        fill_col = (196, 158, 106, 255) if i % 2 == 0 else (146, 116, 82, 255)
+        d.polygon(spoke, fill=fill_col, outline=INK, width=8)
+        # Carved inner diamond notch on alternating spokes
+        mx = cx + math.cos(ang) * 296
+        my = cy + math.sin(ang) * 296
+        if i % 2 == 0:
+            d.ellipse((mx - 22, my - 22, mx + 22, my + 22), fill=GOLD_MID, outline=INK, width=6)
+        else:
+            d.ellipse((mx - 16, my - 16, mx + 16, my + 16), fill=(92, 70, 48, 255), outline=INK, width=5)
+
+    # Carved inner sun ring
+    d.ellipse((cx - 228, cy - 228, cx + 228, cy + 228), fill=(122, 96, 68, 255), outline=INK, width=10)
+    d.ellipse((cx - 184, cy - 184, cx + 184, cy + 184), fill=GOLD_DARK, outline=INK, width=9)
+    d.ellipse((cx - 146, cy - 146, cx + 146, cy + 146), fill=GOLD_MID, outline=INK, width=8)
+
+    # Stylized menacing Mayan Sun Face in center medallion
+    # Eyes
+    for sx in (-48, 48):
+        d.rounded_rectangle((cx + sx - 28, cy - 52, cx + sx + 28, cy - 12), radius=8, fill=INK)
+        d.ellipse((cx + sx - 10, cy - 42, cx + sx + 10, cy - 22), fill=(252, 224, 128, 255))
+    # Brow ridge
+    d.line((cx - 82, cy - 66, cx - 12, cy - 48, cx + 12, cy - 48, cx + 82, cy - 66), fill=INK, width=12)
+    # Angular nose & grimacing step-tooth mouth
+    d.polygon([(cx, cy - 24), (cx + 18, cy + 14), (cx - 18, cy + 14)], fill=GOLD_DARK, outline=INK, width=7)
+    d.rounded_rectangle((cx - 72, cy + 32, cx + 72, cy + 80), radius=10, fill=INK)
+    for tx in (-50, -18, 14, 46):
+        d.rectangle((cx + tx - 10, cy + 38, cx + tx + 10, cy + 56), fill=DIE_CUT_CREAM)
+        d.rectangle((cx + tx - 10, cy + 60, cx + tx + 10, cy + 74), fill=DIE_CUT_CREAM)
+
+    # Hand-drawn cracks & corrugated flute peeks + masking-tape patch for craft charm!
+    cracks = [
+        [(235, 290), (288, 326), (318, 378)],
+        [(778, 330), (722, 362), (696, 405)],
+        [(312, 742), (368, 694), (412, 672)],
+        [(720, 725), (672, 668), (642, 646)],
+    ]
+    for crack in cracks:
+        d.line(crack, fill=INK, width=8)
+
+    # Masking tape cross-patch holding a cracked upper edge together
+    tape_pts = [(338, 124), (452, 102), (464, 152), (350, 174)]
+    d.polygon(tape_pts, fill=TAPE_COLOR, outline=INK_SOFT, width=5)
+
+    # Moss tufts glued along two rim spots
+    d.ellipse((690, 210, 774, 268), fill=MOSS_MID, outline=INK, width=7)
+    d.ellipse((724, 240, 788, 286), fill=MOSS_LIGHT, outline=INK, width=6)
+    d.ellipse((202, 640, 276, 706), fill=MOSS_DARK, outline=INK, width=7)
+
+    return finish_sprite(img, (512, 512), border_px=16, edge_px=6, seed=1202, marker_strength=0.72)
+
+
 def main():
     print("Generating cardboard textures & normal maps...")
     gen_cardboard_face(512, (192, 152, 106), "cardboard_face", glyph_strength=0.0, dark=False)
@@ -2567,6 +2652,7 @@ def main():
     draw_jeep_and_obstacles()
     draw_raft_and_waterfall()
     draw_horizon_vista_assets()
+    draw_rolling_boulder().save(SPR_DIR / "hazard_rolling_boulder.png")
 
     print("Generating HUD assets...")
     draw_hud_assets()

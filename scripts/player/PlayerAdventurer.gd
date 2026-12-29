@@ -1240,17 +1240,6 @@ func _update_flashlight_beam(delta: float) -> void:
 				if dot >= cos(deg_to_rad(26.0)):
 					enemy.call("on_illuminated", delta)
 
-	# Notify Solar Prisms and light-activated diorama mechanisms!
-	for receptor in get_tree().get_nodes_in_group("light_receptors"):
-		if receptor is Node3D and receptor.has_method("on_illuminated"):
-			var to_rec: Vector3 = ((receptor as Node3D).global_position + Vector3(0.0, 0.95, 0.0)) - _flashlight_pivot.global_position
-			to_rec.z = 0.0
-			var rdist := to_rec.length()
-			if rdist > 0.1 and rdist < 11.5:
-				var rdot := beam_dir.dot(to_rec / rdist)
-				if rdot >= cos(deg_to_rad(32.0)):
-					receptor.call("on_illuminated", delta)
-
 
 func take_damage(amount: int = 1, knock_dir_x: float = 0.0) -> void:
 	if is_dead or _invuln_timer > 0.0 or not controls_enabled:

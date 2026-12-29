@@ -932,34 +932,36 @@ func _run_all() -> void:
 		"Cave rooms have non-overlapping side walls, non-shadowing WallRims, and clear room_03 bounds (issues=%s)" % str(wall_issues)
 	)
 
-	# 34. Final Room (room_06: The Sun Vault): flashlight-charged Solar Prisms unfold OrigamiPopPlatforms & unlock the Golden Sun Idol seal
+	# 34. Final Room (room_06: The Sun Sanctum): tilting SeesawBridges, swinging PendulumBlades & Golden Sun Idol
 	rm.load_room_immediate("room_06", "left", false, true)
 	await _wait_physics(4)
-	var r6_prisms := rm.current_room.find_children("*", "SunPrismSwitch", true, false)
-	var r6_pops := rm.current_room.find_children("*", "OrigamiPopPlatform", true, false)
+	var r6_seesaws := rm.current_room.find_children("*", "SeesawBridge", true, false)
+	var r6_pendulums := rm.current_room.find_children("*", "PendulumBlade", true, false)
+	var r6_sunbeams := rm.current_room.find_children("SunBeam", "MeshInstance3D", true, false)
 	var r6_idols := 0
 	for n in rm.current_room.find_children("*", "PickupItem", true, false):
 		if (n as PickupItem).item_type == PickupItem.ItemType.IDOL:
 			r6_idols += 1
-	var p1: SunPrismSwitch = r6_prisms[0] as SunPrismSwitch if r6_prisms.size() >= 1 else null
-	var p1_pop: OrigamiPopPlatform = p1.linked_platforms[0] if (p1 != null and not p1.linked_platforms.is_empty()) else null
-	var pop_started_folded := p1_pop != null and not p1_pop.is_unfolded and p1_pop.collision_layer == 0
-	player.global_position = Vector3(-14.2, 0.1, 0.0)
-	player.set_facing(1)
-	player.controls_enabled = true
-	player.set_flashlight(true)
-	await _wait_physics(45)
-	player.set_flashlight(false)
-	var p1_charged_and_unfolded := p1 != null and p1.is_charged and p1_pop != null and p1_pop.is_unfolded and p1_pop.collision_layer == CardboardBuilder.WORLD_LAYER
-	for idx in range(1, r6_prisms.size()):
-		(r6_prisms[idx] as SunPrismSwitch).complete_charge()
-	await _wait_physics(4)
-	var seal_unlocked: bool = bool(rm.current_room.get("vault_unlocked"))
-	var seal_body := rm.current_room.get_node_or_null("SunVaultSeal") as StaticBody3D
-	var seal_disabled := seal_body != null and seal_body.collision_layer == 0
+	var lighting_ok := rm.current_room.is_twilight_cavern and not rm.current_room.is_dark_room
+	var seesaw_tilted := false
+	if r6_seesaws.size() >= 1:
+		var s1 := r6_seesaws[0] as SeesawBridge
+		player.global_position = s1.global_position + Vector3(2.2, 1.6, 0.0)
+		player.velocity = Vector3.ZERO
+		player.controls_enabled = true
+		await _wait_physics(30)
+		seesaw_tilted = s1.current_tilt_rad < -0.05
+	var pend_ok := false
+	if r6_pendulums.size() >= 1:
+		var pb := r6_pendulums[0] as PendulumBlade
+		var blade_front := pb.get_node_or_null("VisualPivot/SwingPivot/BladeStandee/Front") as Sprite3D
+		var tex_ok := blade_front != null and blade_front.texture != null and blade_front.texture.resource_path.ends_with("trap_pendulum_blade.png")
+		var ang_a := pb.current_angle
+		await _wait_physics(10)
+		pend_ok = tex_ok and absf(pb.current_angle - ang_a) > 0.04
 	_assert(
-		r6_prisms.size() == 3 and r6_pops.size() >= 5 and r6_idols == 1 and pop_started_folded and p1_charged_and_unfolded and seal_unlocked and seal_disabled,
-		"Room 6 (Sun Vault Finale): prisms=%d, pops=%d, idols=%d, folded=%s, lit_unfold=%s, unlocked=%s" % [r6_prisms.size(), r6_pops.size(), r6_idols, str(pop_started_folded), str(p1_charged_and_unfolded), str(seal_unlocked and seal_disabled)]
+		lighting_ok and r6_seesaws.size() >= 2 and r6_pendulums.size() >= 3 and r6_idols == 1 and r6_sunbeams.is_empty() and seesaw_tilted and pend_ok,
+		"Room 6 (The Sun Sanctum): twilight=%s, seesaws=%d, pendulums=%d, idols=%d, tilted=%s, pend_swing=%s" % [str(lighting_ok), r6_seesaws.size(), r6_pendulums.size(), r6_idols, str(seesaw_tilted), str(pend_ok)]
 	)
 
 	# 35. Verify popup plaque bounds & text wrapping (Victory overlay & long toast fit cleanly inside borders)

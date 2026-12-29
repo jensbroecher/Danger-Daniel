@@ -393,7 +393,7 @@ func _build_debug_menu() -> void:
 		["room_04", "1-8  Ancient Aqueduct"],
 		["room_04b", "1-9  Flooded Catacombs"],
 		["room_05", "1-10 Sunken Catacombs"],
-		["room_06", "1-11 Sun Vault Finale"],
+		["room_06", "1-11 The Sun Sanctum"],
 	]
 	for entry in rooms:
 		var rid := str(entry[0])
